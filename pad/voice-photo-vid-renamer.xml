@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>make_pad.py</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set used by software authors to share information about their programs. Spec: https://pad.asp-software.org/</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>DJThomas</Company_Name>
+    <Country>USA</Country>
+    <Company_WebSite_URL>https://github.com/DJT1953/DJT-apps</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>DJThomas</Author_First_Name>
+      <Author_Email>djthomas1753@gmail.com</Author_Email>
+      <Contact_First_Name>DJThomas</Contact_First_Name>
+      <Contact_Email>djthomas1753@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>djthomas1753@gmail.com</Support_Email>
+      <General_Email>djthomas1753@gmail.com</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Voice Photo-Vid Renamer</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>28</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>WinOther</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>First release.</Program_Change_Info>
+    <Program_Category_Class>System Utilities::File &amp; Disk Management</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>67978696</File_Size_Bytes>
+      <File_Size_K>66385</File_Size_K>
+      <File_Size_MB>64.83</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>rename photos by voice, rename videos, voice renamer, speech, dictation, rename pictures, RAW photos, song titles, big buttons, tremor, low vision, accessibility, offline, free, windows</Keywords>
+      <Char_Desc_45>Renames photos and videos by voice</Char_Desc_45>
+      <Char_Desc_80>Say each photo's or video's new name while you see it; songs get spoken titles.</Char_Desc_80>
+      <Char_Desc_250>Pick the first photo, video or song in a folder, say its new name and say Done; the next one opens. Spoken dates become numerals. Big buttons, Undo, and speech read on this PC. The 483 MB speech reader downloads once.</Char_Desc_250>
+      <Char_Desc_450>Pick the first photo, video or song in a folder, say its new name and say Done; the next one opens. Spoken dates become numerals. Big buttons, Undo, and speech read on this PC. The 483 MB speech reader downloads once. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
+      <Char_Desc_2000>The Voice Photo-Vid Renamer renames your pictures, camera RAW photos and videos by voice, one at a time, while you look at each one. Pick the first file in a folder; it shows big on the left, you say its new name, pause, and say Done. The file is renamed and the next one opens by itself. No typing is needed, but you can type too. Say a date the way you normally would and it is written with numerals, year first (1941-05-10), so the files sort in date order; seven other date styles are offered. Codes said one letter at a time are joined (zero five V one becomes 05V1), and "change ABC to XYZ" changes a word in many file names at once. For songs (MP3, M4A, WMA, FLAC, WAV and more), what you say becomes the title inside the file, and its name stays as it is. Every step also has a big worded button, a second click from a shaky hand is ignored, and Undo works even after the program is closed and opened again. Phone pictures' partner files (Live Photo videos, edit notes) keep their names paired. Works with HEIC, JPG, PNG, TIFF, WebP, Canon, Nikon and Sony RAW, MP4, MOV, AVI, MKV and more, on the PC or a flash drive. Speech is understood on this computer by NVIDIA's free Parakeet reader, downloaded once (483 MB); after that it works without the internet and nothing you say leaves the PC. Needs a microphone. English only.
+
+Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/voice-photo-vid-renamer-v1.0.0</Application_Info_URL>
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/voice-photo-vid-renamer.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/voice-photo-vid-renamer-icon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/voice-photo-vid-renamer.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/voice-photo-vid-renamer-v1.0.0/Voice.Photo-Vid.Renamer.Setup.1.0.0.exe</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Voice Photo-Vid Renamer is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Voice Photo-Vid Renamer is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>

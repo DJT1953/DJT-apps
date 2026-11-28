@@ -29,6 +29,7 @@ Each app has a **Check for updates** button that opens [the page with the newest
 | Song Cleaner | Tidies a folder of MP3s recorded from the radio: better names, copies of the same song removed, talk trimmed from the ends. Nothing is deleted; Undo puts it back. |
 | Photo Stitcher | Joins overlapping photos into one big panorama, in any order: side by side, top to bottom, or in rows and columns. Trims the ragged edges; an Adjust window turns, squares up, crops and resizes it. Opens iPhone HEIC photos. Your photos are never changed. |
 | Dating Photographs | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
+| Voice Photo-Vid Renamer | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
 
 
 ## Before you install
@@ -60,12 +61,12 @@ Settings > Apps > Installed apps > pick the app > **Uninstall**.
 
 ## Licenses
 
-The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, pillow-heif (libheif, x265), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
+The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, pillow-heif (libheif, x265), sherpa-onnx (ONNX Runtime), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
 and where to get their source code, are in the `licenses` folder inside each installed app.
 Document Reformatter, Document Renamer and Find and Replace use only parts that come with Windows,
 so they have no `licenses` folder.
 
-Song Cleaner, Music Player and Photo Stitcher are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder.
+Song Cleaner, Music Player, Photo Stitcher and Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder.
 
 ## For download sites
 
