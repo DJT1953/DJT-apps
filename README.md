@@ -30,6 +30,7 @@ Each app has a **Check for updates** button that opens [the page with the newest
 | Photo Stitcher | Joins overlapping photos into one big panorama, in any order: side by side, top to bottom, or in rows and columns. Trims the ragged edges; an Adjust window turns, squares up, crops and resizes it. Opens iPhone HEIC photos. Your photos are never changed. |
 | Dating Photographs | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
 | Voice Photo-Vid Renamer | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
+| Regain File-Folder Ownership | Fixes "You don't have permission" and "Access is denied" on your own files, such as files copied from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts every owner, permission and Read-only mark back. **Needs an administrator account.** |
 
 
 ## Before you install
@@ -39,13 +40,16 @@ Each app has a **Check for updates** button that opens [the page with the newest
 - **Antivirus warnings.** A few antivirus programs wrongly flag new, unsigned programs. Each download page lists the file's SHA-256 fingerprint, so you can check you have the real file: in PowerShell, type `Get-FileHash` followed by the file's name, and compare.
 - **Microsoft Word.** Document Reformatter needs Microsoft Word, which isn't included. Document Renamer needs Word or the free LibreOffice only to name files from the words inside Word and RTF files. Proofreader works without Word on .docx and .txt files; only .doc and .rtf files need it. Find and Replace needs Word for Word and RTF files; .txt files work without it. Book Reader uses Word only to save a copy of a book as Word. Their Setup tells you if these aren't found. Combine Document Files needs Word only to read .doc and .rtf files and to save as .doc, .rtf or PDF; .docx files work without it.
 - **No administrator password needed.** Apps install to `C:\Users\<you>\DJT_Code\<app name>`.
+  The one exception is Regain File-Folder Ownership, which changes who owns files: it installs
+  to Program Files, and Windows asks for admin rights when it installs and each time it starts.
 
 ## Install
 
 1. Double-click the Setup.exe.
 2. Windows may show a blue box saying **"Windows protected your PC"** because the app isn't
    from a big company. Click **More info**, then **Run anyway**.
-3. Click **Next** a few times. No administrator password is needed.
+3. Click **Next** a few times. No administrator password is needed (except for Regain
+   File-Folder Ownership, see above).
 
 Apps install to `C:\Users\<your name>\DJT_Code\<app name>`, with a Desktop shortcut and a
 Start menu entry.
@@ -57,14 +61,15 @@ old version first: Setup replaces it in the same folder and keeps your settings.
 
 ## Remove
 
-Settings > Apps > Installed apps > pick the app > **Uninstall**.
+Settings > Apps > Installed apps > pick the app > **Uninstall**. Uninstalling Regain File-Folder
+Ownership also deletes its undo lists, so do any Undo you want first.
 
 ## Licenses
 
 The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, pillow-heif (libheif, x265), sherpa-onnx (ONNX Runtime), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
 and where to get their source code, are in the `licenses` folder inside each installed app.
-Document Reformatter, Document Renamer and Find and Replace use only parts that come with Windows,
-so they have no `licenses` folder.
+Document Reformatter, Document Renamer, Find and Replace and Regain File-Folder Ownership use only
+parts that come with Windows, so they have no `licenses` folder.
 
 Song Cleaner, Music Player, Photo Stitcher and Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder.
 
