@@ -21,10 +21,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Cross Folder Compare</Program_Name>
-    <Program_Version>1.2.3</Program_Version>
+    <Program_Name>Cross Folder Compare - Backup Restore</Program_Name>
+    <Program_Version>1.3.0</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Release_Day>29</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Fix: if the list of moved files was changed by hand in Excel (a row cut short, or a note typed in an extra cell), Undo no longer stops with an error. It puts back every file it can and names any line it can't.</Program_Change_Info>
+    <Program_Change_Info>New: a Restore from Backup tab brings back lost files, an older version of a file, or the original of an edited photo from a backup, or makes and updates a backup from the PC. It shows what will happen first, never deletes anything, and has Undo. The program is now named Cross Folder Compare - Backup Restore. Installing it replaces 1.2.3; there is no need to uninstall first.</Program_Change_Info>
     <Program_Category_Class>System Utilities::File &amp; Disk Management</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>17036532</File_Size_Bytes>
-      <File_Size_K>16637</File_Size_K>
-      <File_Size_MB>16.25</File_Size_MB>
+      <File_Size_Bytes>17092055</File_Size_Bytes>
+      <File_Size_K>16691</File_Size_K>
+      <File_Size_MB>16.30</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -46,29 +46,29 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>duplicate photos, compare folders, find duplicates, similar images, duplicate documents, free, windows</Keywords>
-      <Char_Desc_45>Finds photos and documents two folders share</Char_Desc_45>
-      <Char_Desc_80>Finds matching photos and documents in two folders, even renamed or resized.</Char_Desc_80>
-      <Char_Desc_250>Choose Folder A and Folder B, then compare. Photos that look the same (even resized) and documents with the same words are listed side by side. It can move the extra copies to a folder, never deleting them, with Undo.</Char_Desc_250>
-      <Char_Desc_450>Choose Folder A and Folder B, then compare. Photos that look the same (even resized) and documents with the same words are listed side by side. It can move the extra copies to a folder, never deleting them, with Undo. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Cross Folder Compare finds the photos and documents that two folders have in common, even when the copies have different names, sizes or formats. Click 1. Choose Folder A, 2. Choose Folder B, then 3. Compare the two folders. Photos match when they look the same, even if one was resized or re-saved (JPG, PNG, BMP, GIF, TIFF, WebP). Word, OpenDocument, RTF, PDF and text files match when they share the same words; formatting is ignored. Click a row to see both files side by side with a picture or text preview. Show matches at least 95%, 90%, 85% or 80% changes the list instantly. Save list to CSV opens in Excel. To tidy up, pick one rule for every pair (keep the newer, older, bigger or smaller copy, or the sharper photo or longer document) and click Move the extra copies: the other copy of each pair is moved into a REMOVED BY DUPLICATE SCAN folder, never deleted, ties stay put, and Undo puts the files back.
+      <Keywords>duplicate photos, compare folders, find duplicates, similar images, duplicate documents, backup, restore files, flash drive backup, free, windows</Keywords>
+      <Char_Desc_45>Finds look-alike copies; restores backups</Char_Desc_45>
+      <Char_Desc_80>Finds matching photos and documents in two folders, and restores from a backup.</Char_Desc_80>
+      <Char_Desc_250>Compare two folders to find the photos and documents they share, even renamed or resized. Or bring lost files or an older version back from a flash-drive backup, or update it. Look first, tick, copy. Nothing is deleted; Undo puts it back.</Char_Desc_250>
+      <Char_Desc_450>Compare two folders to find the photos and documents they share, even renamed or resized. Or bring lost files or an older version back from a flash-drive backup, or update it. Look first, tick, copy. Nothing is deleted; Undo puts it back. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
+      <Char_Desc_2000>Cross Folder Compare - Backup Restore has two tabs. FIND LOOK-ALIKE COPIES lists the photos and documents that two folders have in common, even when the copies have different names, sizes or formats: photos match when they look the same, Word, OpenDocument, RTF, PDF and text files when they share the same words. Click a row to see both files side by side. Pick one rule (keep the newer, older, bigger or smaller copy, or the sharper photo or longer document) and click Move the extra copies: the other copy of each pair moves into a REMOVED BY DUPLICATE SCAN folder, never deleted, and Undo puts the files back. RESTORE FROM BACKUP brings files back from a flash-drive backup to the PC: files that disappeared, an older version to edit again, or the original of an edited photo. Or it makes or updates the backup from the PC. Choose the backup folder and the PC folder, click Look first (it copies nothing) to see what is missing or changed, tick what you want, then click Copy now. A file on both sides can come in beside the current one with its date in its name, or replace the older or newer copy. Replaced files are set aside, every copy is checked, nothing is deleted, and Undo takes the copy back.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/cross-folder-compare-v1.2.3</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/cross-folder-compare-v1.3.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/cross-folder-compare.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/cross-folder-compare-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/cross-folder-compare.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/cross-folder-compare-v1.2.3/Cross.Folder.Compare.Setup.1.2.3.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/cross-folder-compare-v1.3.0/Cross.Folder.Compare.Setup.1.3.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Cross Folder Compare is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Cross Folder Compare is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Cross Folder Compare - Backup Restore is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Cross Folder Compare - Backup Restore is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>
