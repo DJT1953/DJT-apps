@@ -22,23 +22,23 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free PDF Editor and OCR</Program_Name>
-    <Program_Version>1.0.1</Program_Version>
+    <Program_Version>1.1.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
     <Program_Release_Day>22</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
-    <Program_Release_Status>Minor Update</Program_Release_Status>
+    <Program_Release_Status>Major Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>The zip version now picks a Python its parts can use, and its scanned-page reader starts on a PC with Windows just installed. The installed program works as before.</Program_Change_Info>
+    <Program_Change_Info>New: Flatten (for good, or so it can be undone later) and Unflatten; New PDF; Sheet size; Crop edges; one Edit list for markups and pages; printing at real size. Fixed: dragging pages into a new order in a fillable form lost the form's list of boxes.</Program_Change_Info>
     <Program_Category_Class>Business::Office Suites &amp; Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>129550393</File_Size_Bytes>
-      <File_Size_K>126514</File_Size_K>
-      <File_Size_MB>123.55</File_Size_MB>
+      <File_Size_Bytes>129612976</File_Size_Bytes>
+      <File_Size_K>126575</File_Size_K>
+      <File_Size_MB>123.61</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -46,25 +46,25 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>pdf editor, ocr, searchable pdf, scan to text, pdf to word, deskew, whiten scans, despeckle, annotate pdf, markup, revision cloud, stamps, signature, measure drawings, fill pdf forms, rearrange pages, open source, free, windows</Keywords>
+      <Keywords>pdf editor, ocr, searchable pdf, scan to text, pdf to word, deskew, whiten scans, despeckle, annotate pdf, markup, revision cloud, stamps, signature, measure drawings, fill pdf forms, crop pdf, resize pages, flatten pdf, open source, free, windows</Keywords>
       <Char_Desc_45>Reads, cleans up, marks up and saves PDFs</Char_Desc_45>
       <Char_Desc_80>A free PDF editor that reads scanned words (OCR), cleans up scans and marks up.</Char_Desc_80>
-      <Char_Desc_250>Opens and changes PDFs. It reads the words on scanned pages (OCR) so they can be found, copied and saved to Word; straightens, whitens and despeckles scans; adds text, shapes, clouds, stamps and signatures; measures drawings; fills in forms.</Char_Desc_250>
-      <Char_Desc_450>Opens and changes PDFs. It reads the words on scanned pages (OCR) so they can be found, copied and saved to Word; straightens, whitens and despeckles scans; adds text, shapes, clouds, stamps and signatures; measures drawings; fills in forms. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Free PDF Editor and OCR opens, reads and changes PDFs, with big worded buttons in numbered steps. It reads the words on scanned pages and drawings (OCR) on your own computer, without the internet, so they can be found with Find words (AND, OR and NOT work too), copied, or saved as a Word or text file. It straightens crooked scans, makes gray or yellow paper white and takes away specks first, which makes the reading better. Mark up has text boxes, callouts, sticky notes, highlights, lines, arrows, boxes, circles, revision clouds, a pen, stamps (APPROVED, DRAFT, today's date or your own), your signature and pictures; Type writes on the page in lettering that matches the words printed beside it, and Type over covers printed words with new ones. Measure length and Measure area work on drawings to scale. It fills in forms, adds, removes, rotates, exports and rearranges pages (drag them in a page overview), prints, and saves a copy, a smaller copy or one with a password. Your original file is never changed until you choose to save over it, and Undo takes back every change. Not in this version: blacking out private words for good; White-out and Type over only cover, and the words under them stay in the file. Free software under the GNU AGPL; its source code is on the release page.
+      <Char_Desc_250>Opens and changes PDFs. It reads the words on scanned pages (OCR) so they can be found, copied and saved to Word; straightens and whitens scans; adds text, shapes, clouds, stamps and signatures; measures; fills in forms; crops and resizes pages.</Char_Desc_250>
+      <Char_Desc_450>Opens and changes PDFs. It reads the words on scanned pages (OCR) so they can be found, copied and saved to Word; straightens and whitens scans; adds text, shapes, clouds, stamps and signatures; measures; fills in forms; crops and resizes pages. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
+      <Char_Desc_2000>Free PDF Editor and OCR opens, reads and changes PDFs, with big worded buttons in numbered steps. It reads the words on scanned pages and drawings (OCR) on your own computer, without the internet, so they can be found with Find words (AND, OR and NOT work too), copied, or saved as a Word or text file. It straightens crooked scans, makes gray or yellow paper white and takes away specks first, which makes the reading better. Edit has text boxes, callouts, notes, highlights, lines, arrows, boxes, circles, revision clouds, a pen, stamps, your signature and pictures; Type writes on the page in lettering that matches the words printed beside it, and Type over covers printed words with new ones. Measure length and Measure area work on drawings to scale. It fills in forms, starts new PDFs, adds, removes, rotates, exports and rearranges pages, puts them on another sheet size, crops their edges, and prints, at real size too. Flatten makes markups part of the page, for good or so that Unflatten brings them back. It saves a copy, a smaller copy or one with a password. Your original file is never changed until you choose to save over it, and Undo takes back every change. Not in this version: blacking out private words for good; White-out and Type over only cover, and the words under them stay in the file. Free software under the GNU AGPL; its source code is on the release page.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.0.1</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.1.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/free-pdf-editor-and-ocr.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/free-pdf-editor-and-ocr-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/free-pdf-editor-and-ocr.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/free-pdf-editor-and-ocr-v1.0.1/Free.PDF.Editor.and.OCR.Setup.1.0.1.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/free-pdf-editor-and-ocr-v1.1.0/Free.PDF.Editor.and.OCR.Setup.1.1.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>

@@ -31,7 +31,7 @@ Each app has a **Check for updates** button that opens [the page with the newest
 | Dating Photographs | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
 | Voice Photo-Vid Renamer | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
 | Regain File-Folder Ownership | Fixes "You don't have permission" and "Access is denied" on your own files, such as files copied from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts every owner, permission and Read-only mark back. **Needs an administrator account.** |
-| Free PDF Editor and OCR | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges pages. |
+| Free PDF Editor and OCR | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges, crops and resizes pages; flattens markups. |
 
 
 ## Before you install
