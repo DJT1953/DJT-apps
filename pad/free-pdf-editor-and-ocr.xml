@@ -22,21 +22,21 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free PDF Editor and OCR</Program_Name>
-    <Program_Version>1.0.0</Program_Version>
+    <Program_Version>1.0.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>21</Program_Release_Day>
+    <Program_Release_Day>22</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
-    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>First release.</Program_Change_Info>
+    <Program_Change_Info>The zip version now picks a Python its parts can use, and its scanned-page reader starts on a PC with Windows just installed. The installed program works as before.</Program_Change_Info>
     <Program_Category_Class>Business::Office Suites &amp; Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>129549867</File_Size_Bytes>
+      <File_Size_Bytes>129550393</File_Size_Bytes>
       <File_Size_K>126514</File_Size_K>
       <File_Size_MB>123.55</File_Size_MB>
     </File_Info>
@@ -58,13 +58,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.0.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.0.1</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/free-pdf-editor-and-ocr.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/free-pdf-editor-and-ocr-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/free-pdf-editor-and-ocr.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/free-pdf-editor-and-ocr-v1.0.0/Free.PDF.Editor.and.OCR.Setup.1.0.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/free-pdf-editor-and-ocr-v1.0.1/Free.PDF.Editor.and.OCR.Setup.1.0.1.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
