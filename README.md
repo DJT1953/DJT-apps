@@ -31,6 +31,7 @@ Each app has a **Check for updates** button that opens [the page with the newest
 | Dating Photographs | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
 | Voice Photo-Vid Renamer | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
 | Regain File-Folder Ownership | Fixes "You don't have permission" and "Access is denied" on your own files, such as files copied from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts every owner, permission and Read-only mark back. **Needs an administrator account.** |
+| Free PDF Editor and OCR | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges pages. |
 
 
 ## Before you install
@@ -66,12 +67,12 @@ Ownership also deletes its undo lists, so do any Undo you want first.
 
 ## Licenses
 
-The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, pillow-heif (libheif, x265), sherpa-onnx (ONNX Runtime), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
+The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, PyMuPDF (MuPDF), python-docx, pillow-heif (libheif, x265), sherpa-onnx (ONNX Runtime), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
 and where to get their source code, are in the `licenses` folder inside each installed app.
 Document Reformatter, Document Renamer, Find and Replace and Regain File-Folder Ownership use only
 parts that come with Windows, so they have no `licenses` folder.
 
-Song Cleaner, Music Player, Photo Stitcher and Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder.
+Song Cleaner, Music Player, Photo Stitcher and Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder. Free PDF Editor and OCR is free software under the GNU AGPL (version 3 or later), as PyMuPDF, which it is built on, is; its source code is a zip on its release page too.
 
 ## For download sites
 
