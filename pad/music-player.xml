@@ -22,7 +22,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Music Player</Program_Name>
-    <Program_Version>1.2.0</Program_Version>
+    <Program_Version>1.2.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
     <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>It now asks before it opens folders inside a folder. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: it could freeze when a song stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. It now asks before it opens folders inside a folder. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: it could freeze when a song stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Audio &amp; Multimedia::Audio File Players</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 280 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>76729525</File_Size_Bytes>
-      <File_Size_K>74931</File_Size_K>
-      <File_Size_MB>73.17</File_Size_MB>
+      <File_Size_Bytes>76730393</File_Size_Bytes>
+      <File_Size_K>74932</File_Size_K>
+      <File_Size_MB>73.18</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -60,13 +60,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.2.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.2.1</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/music-player.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/music-player-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/music-player.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/music-player-v1.2.0/Free.Music.Player.Setup.1.2.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/music-player-v1.2.1/Free.Music.Player.Setup.1.2.1.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>

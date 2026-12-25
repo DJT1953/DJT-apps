@@ -22,7 +22,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Find and Replace</Program_Name>
-    <Program_Version>1.3.0</Program_Version>
+    <Program_Version>1.3.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
     <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
@@ -32,11 +32,11 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: links to files beside a document stay right when it is changed in place. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: links to files beside a document stay right when it is changed in place. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Business::Office Suites &amp; Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Word for .docx, .doc and .rtf (not .txt). Portable: 10 MB</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>2178089</File_Size_Bytes>
+      <File_Size_Bytes>2178378</File_Size_Bytes>
       <File_Size_K>2127</File_Size_K>
       <File_Size_MB>2.08</File_Size_MB>
     </File_Info>
@@ -60,13 +60,13 @@ Before you install: Microsoft Word (not included) is needed for Word (.docx, .do
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/find-and-replace-v1.3.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/find-and-replace-v1.3.1</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/find-and-replace.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/find-and-replace-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/find-and-replace.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/find-and-replace-v1.3.0/Free.Find.and.Replace.Setup.1.3.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/find-and-replace-v1.3.1/Free.Find.and.Replace.Setup.1.3.1.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
