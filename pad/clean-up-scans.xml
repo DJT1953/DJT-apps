@@ -21,10 +21,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Clean Up Scans</Program_Name>
-    <Program_Version>1.1.2</Program_Version>
-    <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>24</Program_Release_Day>
+    <Program_Name>Free Clean Up Scans</Program_Name>
+    <Program_Version>1.2.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Fix: the window keeps one size that fits above the taskbar, so it no longer jumps up and down as the status line changes, or reaches below the bottom of a small screen.</Program_Change_Info>
+    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: closing it in the middle could leave half a picture. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Graphic Apps::Editors</Program_Category_Class>
-    <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 160 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>44326693</File_Size_Bytes>
-      <File_Size_K>43288</File_Size_K>
-      <File_Size_MB>42.27</File_Size_MB>
+      <File_Size_Bytes>44422534</File_Size_Bytes>
+      <File_Size_K>43381</File_Size_K>
+      <File_Size_MB>42.36</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -50,25 +50,27 @@
       <Char_Desc_45>Straightens and whitens scanned pages</Char_Desc_45>
       <Char_Desc_80>Squares up, crops and whitens photos of pages, saving clean copies.</Char_Desc_80>
       <Char_Desc_250>Pick a folder of scanned or photographed pages. Each gets a cleaned copy: squared up, cropped to the page, crooked text leveled and a clean white background, resized to the frame you choose. The originals are never changed.</Char_Desc_250>
-      <Char_Desc_450>Pick a folder of scanned or photographed pages. Each gets a cleaned copy: squared up, cropped to the page, crooked text leveled and a clean white background, resized to the frame you choose. The originals are never changed. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Clean Up Scans makes cleaned copies of scanned or photographed pages in a new "cleaned" folder. A page photographed at an angle is found, its perspective corrected and cropped to the page; crooked lines of text are turned level; documents get a pure white background with shadows evened out (this can be turned off), while ordinary photos are left as they are. Screenshots are left square. Each copy is resized to fit the frame (1200 x 900 unless you change it) and marked 600 DPI, and a full-size copy can be kept too. "what was done.txt" lists what happened to each picture. Works with JPG, PNG, TIFF, BMP, GIF and WebP. The originals are never changed.
+      <Char_Desc_450>Pick a folder of scanned or photographed pages. Each gets a cleaned copy: squared up, cropped to the page, crooked text leveled and a clean white background, resized to the frame you choose. The originals are never changed. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 160 MB on a flash drive.</Char_Desc_450>
+      <Char_Desc_2000>Free Clean Up Scans makes cleaned copies of scanned or photographed pages in a new "cleaned" folder. A page photographed at an angle is found, its perspective corrected and cropped to the page; crooked lines of text are turned level; documents get a pure white background with shadows evened out (this can be turned off), while ordinary photos are left as they are. Screenshots are left square. Each copy is resized to fit the frame (1200 x 900 unless you change it) and marked 600 DPI, and a full-size copy can be kept too. "what was done.txt" lists what happened to each picture. Works with JPG, PNG, TIFF, BMP, GIF and WebP. The originals are never changed.
+
+Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 160 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/clean-up-scans-v1.1.2</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/clean-up-scans-v1.2.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/clean-up-scans.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/clean-up-scans-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/clean-up-scans.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/clean-up-scans-v1.1.2/Clean.Up.Scans.Setup.1.1.2.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/clean-up-scans-v1.2.0/Free.Clean.Up.Scans.Setup.1.2.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Clean Up Scans is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Clean Up Scans is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Clean Up Scans is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Clean Up Scans is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

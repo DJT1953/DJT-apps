@@ -5,33 +5,34 @@ everything it needs, so you don't have to install Python or anything else first.
 
 ## Download
 
-Go to **[Releases](../../releases)** and download the Setup.exe for the app you want.
+Click an app's name below, then the Setup.exe on its page. Or go to **[Releases](../../releases)** for all of them.
 
-Each app has a **Check for updates** button that opens [the page with the newest version of every app](https://djt1953.github.io/office-tools-and-learning-games/).
+Each app has an **Update check** button that opens [the page with the newest version of every app](https://djt1953.github.io/office-tools-and-learning-games/).
 
-| App | What it does |
+| App and version | What it does |
 |---|---|
-| Video Player | Plays MP4, MKV, AVI, MOV and most other videos, a whole folder at a time. Full screen, skip 10 s, save a frame as a picture. |
-| Music Player | Plays the music on your PC, about 50,000 internet radio stations, and Spotify, with big buttons and big words. Sleep timer included. |
-| Book Reader | Reads EPUB, Kindle (MOBI, AZW, AZW3), PDF and text books, with a library of covers, bookmarks, notes, search and reading aloud. |
-| Screen Recorder | Films your whole screen with the computer's sound and your voice into one MP4. Ctrl+Alt+R starts it from any program; Esc stops and saves. |
-| Video Editor | Cuts and joins videos and sound files, with volume, fades and added music, then saves a new MP4, MP3 and more. |
-| Audio Editor | Plays and edits MP3, WAV, FLAC and other sound files on a waveform: cut, copy, paste, change the voice, add effects, record, and save. |
-| Photos to Word | Turns photos of printed or handwritten pages into Word files you can edit. Pick a folder of photos; the text is read and laid out like the page. |
-| Combine Document Files | Joins Word and RTF files into one, in the order you choose, each keeping its own look. Tick the files to join; save as .docx, .doc, .rtf or PDF. (Called Combine Word Files up to 1.0.1.) |
-| Document Reformatter | Gives every Word, RTF and text file in a folder one new font, size and spacing. Joins lines broken at every line end and splits giant run-together paragraphs. The originals are kept, unchanged, in an Originals folder. **Needs Microsoft Word.** |
-| Document Renamer | Renames a folder of files at once, or just the ones you pick: from their first words, old names or your own text, with dates and numbers. Tick boxes leave any file out; Undo puts old names back. |
-| Find and Replace | Changes text in many Word, RTF and text files at once: words, formatting, beginnings, endings and sections between two phrases. Shows every change first. **Needs Microsoft Word for Word and RTF files.** |
-| Cross Folder Compare - Backup Restore | Two tabs. One finds the photos and documents two folders have in common, even renamed, resized or re-saved, and can move the extra copies into a REMOVED BY DUPLICATE SCAN folder by one rule (keep the newer, older, bigger, smaller or sharper copy), with Undo. The other brings lost files, an older version, or the original of an edited photo back from a flash-drive backup, or makes and updates a backup from the PC, after a Look first list. Never deletes anything, and has Undo. |
-| Duplicate File Finder | Finds exact copies and look-alike photos, videos and documents, and moves the extras to a review folder. Never deletes anything. |
-| Clean Up Scans | Straightens, crops and whitens photographed or scanned pages, saving cleaned copies and leaving the originals alone. |
-| Proofreader | Fixes spelling, grammar, punctuation and capitals in Word, RTF and text files, saving corrected copies with a report. Its free checker works offline; Word is optional. |
-| Song Cleaner | Tidies a folder of MP3s recorded from the radio: better names, copies of the same song removed, talk trimmed from the ends. Nothing is deleted; Undo puts it back. |
-| Photo Stitcher | Joins overlapping photos into one big panorama, in any order: side by side, top to bottom, or in rows and columns. Trims the ragged edges; an Adjust window turns, squares up, crops and resizes it. Opens iPhone HEIC photos. Your photos are never changed. |
-| Dating Photographs | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
-| Voice Photo-Vid Renamer | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
-| Regain File-Folder Ownership | Fixes "You don't have permission" and "Access is denied" on your own files, such as files copied from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts every owner, permission and Read-only mark back. **Needs an administrator account.** |
-| Free PDF Editor and OCR | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges, crops and resizes pages; flattens markups. |
+| [Free Video Player 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/video-player-v1.2.0) | Plays MP4, MKV, AVI, MOV and most other videos, a whole folder at a time. Full screen, skip 10 s, save a frame as a picture. |
+| [Free Music Player 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.2.0) | Plays the music on your PC, about 50,000 internet radio stations, and Spotify, with big buttons and big words. Sleep timer included. |
+| [Free Book Reader 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/book-reader-v1.2.0) | Reads EPUB, Kindle (MOBI, AZW, AZW3), PDF and text books, with a library of covers, bookmarks, notes, search and reading aloud. |
+| [Free Screen Recorder 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/screen-recorder-v1.2.0) | Films your whole screen with the computer's sound and your voice into one MP4. Ctrl+Alt+R starts it from any program; Esc stops and saves. |
+| [Free Video Editor 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/video-editor-v1.2.0) | Cuts and joins videos and sound files, with volume, fades and added music, then saves a new MP4, MP3 and more. |
+| [Free Audio Editor 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/audio-editor-v1.2.0) | Plays and edits MP3, WAV, FLAC and other sound files on a waveform: cut, copy, paste, change the voice, add effects, record, and save. |
+| [Free Photos to Word 1.3.0](https://github.com/DJT1953/DJT-apps/releases/tag/photos-to-word-v1.3.0) | Turns photos of printed or handwritten pages into Word files you can edit. Pick a folder of photos; the text is read and laid out like the page. |
+| [Free Combine Document Files 1.3.0](https://github.com/DJT1953/DJT-apps/releases/tag/combine-document-files-v1.3.0) | Joins Word and RTF files into one, in the order you choose, each keeping its own look. Tick the files to join; save as .docx, .doc, .rtf or PDF. (Called Combine Word Files at first.) |
+| [Free Document Reformatter 1.5.0](https://github.com/DJT1953/DJT-apps/releases/tag/document-reformatter-v1.5.0) | Gives every Word, RTF and text file in a folder one new font, size and spacing. Joins lines broken at every line end and splits giant run-together paragraphs. The originals are kept, unchanged, in an Originals folder. **Needs Microsoft Word.** |
+| [Free Document Renamer 1.4.0](https://github.com/DJT1953/DJT-apps/releases/tag/document-renamer-v1.4.0) | Renames a folder of files at once, or just the ones you pick: from their first words, old names or your own text, with dates and numbers. Tick boxes leave any file out; Undo puts old names back. |
+| [Free Find and Replace 1.3.0](https://github.com/DJT1953/DJT-apps/releases/tag/find-and-replace-v1.3.0) | Changes text in many Word, RTF and text files at once: words, formatting, beginnings, endings and sections between two phrases. Shows every change first. **Needs Microsoft Word for Word and RTF files.** |
+| [Free Cross Folder Compare - Backup Restore 1.4.0](https://github.com/DJT1953/DJT-apps/releases/tag/cross-folder-compare-v1.4.0) | Two tabs. One finds the photos and documents two folders have in common, even renamed, resized or re-saved, and can move the extra copies into a REMOVED BY DUPLICATE SCAN folder by one rule (keep the newer, older, bigger, smaller or sharper copy), with Undo. The other brings lost files, an older version, or the original of an edited photo back from a flash-drive backup, or makes and updates a backup from the PC, after a Look first list. Never deletes anything, and has Undo. |
+| [Free Duplicate File Finder 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/duplicate-file-finder-v1.2.0) | Finds exact copies and look-alike photos, videos and documents, and moves the extras to a review folder. Never deletes anything. |
+| [Free Clean Up Scans 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/clean-up-scans-v1.2.0) | Straightens, crops and whitens photographed or scanned pages, saving cleaned copies and leaving the originals alone. |
+| [Free Proofreader 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/proofreader-v1.2.0) | Fixes spelling, grammar, punctuation and capitals in Word, RTF and text files, saving corrected copies with a report. Its free checker works offline; Word is optional. |
+| [Free Song Cleaner 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/song-cleaner-v1.2.0) | Tidies a folder of MP3s recorded from the radio: better names, copies of the same song removed, talk trimmed from the ends. Nothing is deleted; Undo puts it back. |
+| [Free Photo Stitcher 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/photo-stitcher-v1.1.0) | Joins overlapping photos into one big panorama, in any order: side by side, top to bottom, or in rows and columns. Trims the ragged edges; an Adjust window turns, squares up, crops and resizes it. Opens iPhone HEIC photos. Your photos are never changed. |
+| [Free Dating Photographs 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/dating-photographs-v1.2.0) | Reads the dates written on old photos (front, border or back, even in handwriting) and renames each one, or a copy of it, by its date, like 1998-10-01.jpg. You check every date first; it can also set Date taken and print the date in orange like a film camera. Undo puts everything back. |
+| [Free Voice Photo-Vid Renamer 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/voice-photo-vid-renamer-v1.1.0) | Renames photos, camera RAW photos and videos by voice while you see each one: say its name, then Done, and the next one opens. Spoken dates become numerals; songs get the title you say. Big buttons, Undo, and speech read on the PC (the speech reader downloads once, 483 MB). Needs a microphone. |
+| [Free Regain File-Folder Ownership 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/regain-file-folder-ownership-v1.1.0) | Fixes "You don't have permission" and "Access is denied" on your own files, such as files copied from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts every owner, permission and Read-only mark back. **Needs an administrator account.** |
+| [Free PDF Editor and OCR 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.2.0) | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges, crops and resizes pages; flattens markups. |
+| [LibreOffice (Portable) 26.8.2.2](https://github.com/DJT1953/DJT-apps/releases/tag/libreoffice-portable-v26.8.2.2) | Only for portable copies on a flash drive: the free office program LibreOffice, put on the drive for the apps that work with Word files. Made by The Document Foundation; not needed for an app installed on your PC. |
 
 
 ## Before you install
@@ -39,9 +40,9 @@ Each app has a **Check for updates** button that opens [the page with the newest
 - **Windows 10 or 11, 64-bit.** The apps don't run on Mac, Linux or 32-bit Windows.
 - **"Windows protected your PC."** The installers aren't code-signed (signing is a paid yearly service), so Windows may show this blue box the first time. Click **More info**, then **Run anyway**.
 - **Antivirus warnings.** A few antivirus programs wrongly flag new, unsigned programs. Each download page lists the file's SHA-256 fingerprint, so you can check you have the real file: in PowerShell, type `Get-FileHash` followed by the file's name, and compare.
-- **Microsoft Word.** Document Reformatter needs Microsoft Word, which isn't included. Document Renamer needs Word or the free LibreOffice only to name files from the words inside Word and RTF files. Proofreader works without Word on .docx and .txt files; only .doc and .rtf files need it. Find and Replace needs Word for Word and RTF files; .txt files work without it. Book Reader uses Word only to save a copy of a book as Word. Their Setup tells you if these aren't found. Combine Document Files needs Word only to read .doc and .rtf files and to save as .doc, .rtf or PDF; .docx files work without it.
+- **Microsoft Word.** Free Document Reformatter needs Microsoft Word, which isn't included. Free Document Renamer needs Word or the free LibreOffice only to name files from the words inside Word and RTF files. Free Proofreader works without Word on .docx and .txt files; only .doc and .rtf files need it. Free Find and Replace needs Word for Word and RTF files; .txt files work without it. Free Book Reader uses Word only to save a copy of a book as Word. Their Setup tells you if these aren't found. A portable copy on a flash drive never uses Word: see below. Free Combine Document Files needs Word only to read .doc and .rtf files and to save as .doc, .rtf or PDF; .docx files work without it.
 - **No administrator password needed.** Apps install to `C:\Users\<you>\DJT_Code\<app name>`.
-  The one exception is Regain File-Folder Ownership, which changes who owns files: it installs
+  The one exception is Free Regain File-Folder Ownership, which changes who owns files: it installs
   to Program Files, and Windows asks for admin rights when it installs and each time it starts.
 
 ## Install
@@ -49,30 +50,53 @@ Each app has a **Check for updates** button that opens [the page with the newest
 1. Double-click the Setup.exe.
 2. Windows may show a blue box saying **"Windows protected your PC"** because the app isn't
    from a big company. Click **More info**, then **Run anyway**.
-3. Click **Next** a few times. No administrator password is needed (except for Regain
-   File-Folder Ownership, see above).
+3. If Setup asks how to install it, choose **Install on this PC**.
+4. Click **Next** a few times. No administrator password is needed (except for Free
+   Regain File-Folder Ownership, see above).
 
 Apps install to `C:\Users\<your name>\DJT_Code\<app name>`, with a Desktop shortcut and a
 Start menu entry.
 
+## Portable: take an app along on a flash drive
+
+Every app except Free Regain File-Folder Ownership can also go on a flash drive and run on any PC with
+Windows 10 or 11, 64-bit. Nothing is installed on that PC.
+
+1. Plug in the flash drive and double-click the same Setup.exe.
+2. Choose **Portable install (flash drive)**, then your drive. The app goes into the `DJTFreeware` folder on it.
+3. On any PC, open that folder and double-click **Start** and the app's name.
+
+- **Room on the drive:** from 10 MB to 940 MB, depending on the app. Each app's page says how much.
+- **Word files:** the portable apps that work with Word files use the free LibreOffice on the same drive, never
+  Microsoft Word. [LibreOffice (Portable) Setup](https://github.com/DJT1953/DJT-apps/releases/tag/libreoffice-portable-v26.8.2.2) puts it there once for all of them. It needs 1.5 to 3 GB more.
+- **On your own PC,** the normal install is better: it adds shortcuts and an uninstaller.
+- **To update a portable copy,** run the newer Setup.exe with the drive plugged in and choose Portable install again.
+- **To remove one,** delete its folder and its Start shortcut from the drive.
+
 ## Update
 
 Download the new version's Setup.exe and double-click it. There is no need to uninstall the
-old version first: Setup replaces it in the same folder and keeps your settings.
+old version first: Setup replaces it in the same folder and keeps your settings. If the app is open, Setup
+asks you to close it first.
 
 ## Remove
 
-Settings > Apps > Installed apps > pick the app > **Uninstall**. Uninstalling Regain File-Folder
-Ownership also deletes its undo lists, so do any Undo you want first.
+Settings > Apps > Installed apps > pick the app > **Uninstall**. Uninstalling Free Regain
+File-Folder Ownership also deletes its undo lists, so do any Undo you want first.
 
 ## Licenses
 
 The apps are free. They are built with free parts such as Python, Qt (PySide6), FFmpeg, RapidOCR (ONNX Runtime), OpenCV, PyMuPDF (MuPDF), python-docx, pillow-heif (libheif, x265), sherpa-onnx (ONNX Runtime), LanguageTool, Java (Eclipse Temurin), mutagen, Chromaprint and soundcard. Their licenses,
 and where to get their source code, are in the `licenses` folder inside each installed app.
-Document Reformatter, Document Renamer, Find and Replace and Regain File-Folder Ownership use only
+Free Document Reformatter, Free Document Renamer, Free Find and Replace and Free Regain File-Folder Ownership use only
 parts that come with Windows, so they have no `licenses` folder.
 
-Song Cleaner, Music Player, Photo Stitcher and Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Song Cleaner and Music Player also install it in their `source` folder. Free PDF Editor and OCR is free software under the GNU AGPL (version 3 or later), as PyMuPDF, which it is built on, is; its source code is a zip on its release page too.
+Free Song Cleaner, Free Music Player, Free Photo Stitcher and Free Voice Photo-Vid Renamer are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Free Song Cleaner and Free Music Player also install it in their `source` folder. Free PDF Editor and OCR is free software under the GNU AGPL (version 3 or later), as PyMuPDF, which it is built on, is; its source code is a zip on its release page too.
+
+LibreOffice is made by The Document Foundation and its volunteers, and LibreOffice is their trademark. It is
+free software under the Mozilla Public License 2.0; its source code is at
+[download.documentfoundation.org](https://download.documentfoundation.org/libreoffice/src/26.8.2/). DJThomas only put
+the portable copy together from its program files.
 
 ## For download sites
 

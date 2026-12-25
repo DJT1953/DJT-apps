@@ -21,10 +21,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Dating Photographs</Program_Name>
-    <Program_Version>1.1.1</Program_Version>
-    <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Name>Free Dating Photographs</Program_Name>
+    <Program_Version>1.2.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>On small laptop screens (1366 x 768, or 1920 x 1080 at 150%) every step, line and button now shows. Before, the bottom of the photo list, its counts line and the tip under the date box were cut off.</Program_Change_Info>
+    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Graphic Apps::Editors</Program_Category_Class>
-    <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 250 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>87830311</File_Size_Bytes>
-      <File_Size_K>85772</File_Size_K>
-      <File_Size_MB>83.76</File_Size_MB>
+      <File_Size_Bytes>87913695</File_Size_Bytes>
+      <File_Size_K>85853</File_Size_K>
+      <File_Size_MB>83.84</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -50,25 +50,27 @@
       <Char_Desc_45>Renames old photos by the dates on them</Char_Desc_45>
       <Char_Desc_80>Reads the dates handwritten on old photos; renames or copies each by its date.</Char_Desc_80>
       <Char_Desc_250>Pick a folder of scanned photos. The dates written on the front, the white border or the back are read, even in handwriting. Each photo is moved or copied to a Dated Photographs folder under its date, like 1998-10-01.jpg. You check every date first.</Char_Desc_250>
-      <Char_Desc_450>Pick a folder of scanned photos. The dates written on the front, the white border or the back are read, even in handwriting. Each photo is moved or copied to a Dated Photographs folder under its date, like 1998-10-01.jpg. You check every date first. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Dating Photographs reads the dates written on your old photos, on the front, the white border or the back (scanned as its own file), and renames each photo by its date, like 1998-10-01.jpg, in a Dated Photographs folder, so sorted by name they are in date order. You choose whether the photos are moved there, or copied there and left untouched where they are. It reads handwriting and print, and the orange date a film camera printed in the corner. Oct-98, 98-Oct, June 12, 1975, 3/15/91, Christmas 1987, Summer '82 and 1959 07 all become dates; a date with no day gets the 1st. Birth, death and wedding dates in a family-tree caption are told apart from the photo's own date. You check each date before anything moves: click a photo to see it, with a box round the words its date came from, type a different date, or untick it to leave it where it is. Options: keep the old name after the date, a folder for each year, set each photo's Date taken so photo programs sort it right, and print the date on the photo in orange like a film camera. Undo puts everything back, or takes the copies away. Every move and copy is listed in a file Excel opens. The reading happens on this computer; nothing is uploaded. Everything it needs is included.
+      <Char_Desc_450>Pick a folder of scanned photos. The dates written on the front, the white border or the back are read, even in handwriting. Each photo is moved or copied to a Dated Photographs folder under its date, like 1998-10-01.jpg. You check every date first. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 250 MB on a flash drive.</Char_Desc_450>
+      <Char_Desc_2000>Free Dating Photographs reads the dates written on your old photos, on the front, the white border or the back (scanned as its own file), and renames each photo by its date, like 1998-10-01.jpg, in a Dated Photographs folder, so sorted by name they are in date order. You choose whether the photos are moved there, or copied there and left untouched where they are. It reads handwriting and print, and the orange date a film camera printed in the corner. Oct-98, 98-Oct, June 12, 1975, 3/15/91, Christmas 1987, Summer '82 and 1959 07 all become dates; a date with no day gets the 1st. Birth, death and wedding dates in a family-tree caption are told apart from the photo's own date. You check each date before anything moves: click a photo to see it, with a box round the words its date came from, type a different date, or untick it to leave it where it is. Options: keep the old name after the date, a folder for each year, set each photo's Date taken so photo programs sort it right, and print the date on the photo in orange like a film camera. Undo puts everything back, or takes the copies away. Every move and copy is listed in a file Excel opens. The reading happens on this computer; nothing is uploaded. Everything it needs is included.
+
+Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 250 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/dating-photographs-v1.1.1</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/dating-photographs-v1.2.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/dating-photographs.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/dating-photographs-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/dating-photographs.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/dating-photographs-v1.1.1/Dating.Photographs.Setup.1.1.1.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/dating-photographs-v1.2.0/Free.Dating.Photographs.Setup.1.2.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Dating Photographs is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Dating Photographs is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Dating Photographs is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Dating Photographs is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

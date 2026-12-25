@@ -21,10 +21,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Music Player</Program_Name>
-    <Program_Version>1.1.3</Program_Version>
+    <Program_Name>Free Music Player</Program_Name>
+    <Program_Version>1.2.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>On a new PC with Windows just installed, the radio station list and the names of Spotify links could fail because Windows had not fetched the website's security certificate yet. Now it does. Nothing else changed.</Program_Change_Info>
+    <Program_Change_Info>It now asks before it opens folders inside a folder. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: it could freeze when a song stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Audio &amp; Multimedia::Audio File Players</Program_Category_Class>
-    <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 280 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>76612972</File_Size_Bytes>
-      <File_Size_K>74817</File_Size_K>
-      <File_Size_MB>73.06</File_Size_MB>
+      <File_Size_Bytes>76729525</File_Size_Bytes>
+      <File_Size_K>74931</File_Size_K>
+      <File_Size_MB>73.17</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -50,25 +50,27 @@
       <Char_Desc_45>Plays your music, internet radio and Spotify</Char_Desc_45>
       <Char_Desc_80>Big-button player for the music on your PC, 50,000 radio stations and Spotify.</Char_Desc_80>
       <Char_Desc_250>Open a folder and every song plays, with big buttons and big words. Search about 50,000 free radio stations and pause or rewind live radio. Work the Spotify app from the same buttons. A sleep timer can stop the music and shut down the PC.</Char_Desc_250>
-      <Char_Desc_450>Open a folder and every song plays, with big buttons and big words. Search about 50,000 free radio stations and pause or rewind live radio. Work the Spotify app from the same buttons. A sleep timer can stop the music and shut down the PC. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Music Player plays the music on this computer, internet radio and Spotify, with big buttons and big words. My Music: Open a folder... plays every song in it and its subfolders; Add songs... and Add a folder... add more to the list. Your last folders stay as buttons; search, sort, shuffle and repeat the list, change the speed, and save or open playlists. The list and the place in the song are remembered. Radio: search about 50,000 free stations by name, type of music or country; the last hour is kept, so live radio can be paused, sent back and repeated, and Go live catches up. Spotify: the player's Play, Next, Previous, volume and Mute work the Spotify app (needs the Spotify app and an account). The sleep timer stops the music after a while or at the end of the song, and can then close the player, put the computer to sleep or shut it down, after a warning you can cancel. Free software under the GPL; its source code comes with it.
+      <Char_Desc_450>Open a folder and every song plays, with big buttons and big words. Search about 50,000 free radio stations and pause or rewind live radio. Work the Spotify app from the same buttons. A sleep timer can stop the music and shut down the PC. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 280 MB on a flash drive.</Char_Desc_450>
+      <Char_Desc_2000>Free Music Player plays the music on this computer, internet radio and Spotify, with big buttons and big words. My Music: Open folder... plays every song in it, and asks about folders inside it; Add songs... and Add folder... add more to the list. Folders you opened stay as buttons; search, sort, shuffle and repeat the list, change the speed, save or open playlists, and go on where you left off next time, if you tick that. Radio: search about 50,000 free stations by name, type of music or country; the last hour is kept, so live radio can be paused, sent back and repeated, and Go live catches up. Spotify: the player's Play, Next, Previous, volume and Mute work the Spotify app (needs the Spotify app and an account). The sleep timer stops the music after a while or at the end of the song, and can then close the player, put the computer to sleep or shut it down, after a warning you can cancel. Free software under the GPL; its source code comes with it.
+
+Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 280 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.1.3</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.2.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/music-player.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/music-player-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/music-player.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/music-player-v1.1.3/Music.Player.Setup.1.1.3.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/music-player-v1.2.0/Free.Music.Player.Setup.1.2.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Music Player is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Music Player is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Music Player is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Music Player is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

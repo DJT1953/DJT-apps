@@ -21,23 +21,23 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Regain File-Folder Ownership</Program_Name>
-    <Program_Version>1.0.0</Program_Version>
-    <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>29</Program_Release_Day>
+    <Program_Name>Free Regain File-Folder Ownership</Program_Name>
+    <Program_Version>1.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
-    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>First release.</Program_Change_Info>
+    <Program_Change_Info>New: an About button says the version, who the program is from and where its folder is. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>System Utilities::File &amp; Disk Management</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. An administrator account</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>2092533</File_Size_Bytes>
-      <File_Size_K>2043</File_Size_K>
+      <File_Size_Bytes>2095365</File_Size_Bytes>
+      <File_Size_K>2046</File_Size_K>
       <File_Size_MB>2.00</File_Size_MB>
     </File_Info>
     <Expire_Info>
@@ -51,24 +51,24 @@
       <Char_Desc_80>Fixes Access denied on your own files: you become the owner; Undo puts it back.</Char_Desc_80>
       <Char_Desc_250>Fixes "You don't have permission" and "Access is denied" on your own files, such as files from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts it all back.</Char_Desc_250>
       <Char_Desc_450>Fixes "You don't have permission" and "Access is denied" on your own files, such as files from an old computer: you become the owner, can open and change them, and Read-only goes. Check changes nothing; Undo puts it all back. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Regain File-Folder Ownership gives you back your own files when Windows says "You don't have permission" or "Access is denied", or when files are stuck as Read-only. It happens most with files copied from an old computer or an outside drive, which still belong to the old computer's account. It makes you the owner, lets you open and change everything, and turns off Read-only, in Desktop, Downloads, Documents, Pictures, Music, Videos and any other folders you pick, all the way down. Check counts what needs fixing and changes nothing. Fix saves an undo list first, and Undo the last fix puts every owner, permission and Read-only mark back exactly as it was, even after the program is closed and opened again. It never touches Windows, Program Files, programs' settings (AppData), whole drives, network folders, links to other places, Git projects or folders you list to leave alone, and it asks before changing a folder in another person's account. Only an administrator of the PC can use it, in their own account. Big worded buttons in numbered steps, and a guide. It uses only Windows' own PowerShell, so there is nothing else to install.
+      <Char_Desc_2000>Free Regain File-Folder Ownership gives you back your own files when Windows says "You don't have permission" or "Access is denied", or when files are stuck as Read-only. It happens most with files copied from an old computer or an outside drive, which still belong to the old computer's account. It makes you the owner, lets you open and change everything, and turns off Read-only, in Desktop, Downloads, Documents, Pictures, Music, Videos and any other folders you pick, all the way down. Check counts what needs fixing and changes nothing. Fix saves an undo list first, and Undo fix puts every owner, permission and Read-only mark back exactly as it was, even after the program is closed and opened again. It never touches Windows, Program Files, programs' settings (AppData), whole drives, network folders, links to other places, Git projects or folders you list to leave alone, and it asks before changing a folder in another person's account. Only an administrator of the PC can use it, in their own account. Big worded buttons in numbered steps, and a guide. It uses only Windows' own PowerShell, so there is nothing else to install.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. It needs an administrator account: Windows asks for admin rights when it installs and each time it starts (click Yes).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/regain-file-folder-ownership-v1.0.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/regain-file-folder-ownership-v1.1.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/regain-file-folder-ownership.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/regain-file-folder-ownership-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/regain-file-folder-ownership.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/regain-file-folder-ownership-v1.0.0/Regain.File-Folder.Ownership.Setup.1.0.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/regain-file-folder-ownership-v1.1.0/Free.Regain.File-Folder.Ownership.Setup.1.1.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Regain File-Folder Ownership is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Regain File-Folder Ownership is free and comes with no warranty. Use it at your own risk. It uses only parts that come with Windows, so it brings no other licenses.</EULA>
+    <Distribution_Permissions>Free Regain File-Folder Ownership is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Regain File-Folder Ownership is free and comes with no warranty. Use it at your own risk. It uses only parts that come with Windows, so it brings no other licenses.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

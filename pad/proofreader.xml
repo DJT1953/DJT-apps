@@ -21,10 +21,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Proofreader</Program_Name>
-    <Program_Version>1.1.3</Program_Version>
-    <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Name>Free Proofreader</Program_Name>
+    <Program_Version>1.2.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>25</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>The window now fits a small laptop screen (1366 x 768) above the taskbar. Before, its bottom buttons could be under the taskbar.</Program_Change_Info>
+    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: closing it in the middle looked frozen; now it says it is saving your place. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Business::Office Suites &amp; Tools</Program_Category_Class>
-    <Program_System_Requirements>Windows 10 or 11, 64-bit. Word optional, needed only for .doc and .rtf</Program_System_Requirements>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit. Word optional, needed only for .doc and .rtf. Portable: 890 MB</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>289400918</File_Size_Bytes>
-      <File_Size_K>282618</File_Size_K>
-      <File_Size_MB>275.99</File_Size_MB>
+      <File_Size_Bytes>289485391</File_Size_Bytes>
+      <File_Size_K>282701</File_Size_K>
+      <File_Size_MB>276.07</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -50,25 +50,27 @@
       <Char_Desc_45>Fixes spelling and grammar in documents</Char_Desc_45>
       <Char_Desc_80>Batch-corrects spelling, grammar and punctuation in Word, RTF and text files.</Char_Desc_80>
       <Char_Desc_250>Add documents or whole folders and press Start: spelling, grammar, punctuation, spacing and capitals are fixed in corrected copies, with a report. Doubtful spots are listed, not changed. A free checker is built in and works offline.</Char_Desc_250>
-      <Char_Desc_450>Add documents or whole folders and press Start: spelling, grammar, punctuation, spacing and capitals are fixed in corrected copies, with a report. Doubtful spots are listed, not changed. A free checker is built in and works offline. Word optional; needed only for .doc and .rtf. Free. Windows 10 or 11, 64-bit; nothing else to install.</Char_Desc_450>
-      <Char_Desc_2000>Proofreader corrects spelling, grammar, punctuation, spacing and capital letters in Word (.doc, .docx), Rich Text (.rtf) and text (.txt) documents, one or hundreds at a time. Add files or whole folders, tick what to fix and click Start proofreading. Corrected copies go into a "corrected" folder beside the originals, which are never changed, and a report lists every change. Anything doubtful is not changed but listed under "Left for you to decide" with the likely choices. Names, words in capitals and swear words are left alone. Pause, Stop and pick up where you left off. The free checker, LanguageTool with its own Java, comes inside and runs on your computer only, so nothing you write goes online. When Microsoft Word is installed, its checker gives a second opinion. English (United States).
+      <Char_Desc_450>Add documents or whole folders and press Start: spelling, grammar, punctuation, spacing and capitals are fixed in corrected copies, with a report. Doubtful spots are listed, not changed. A free checker is built in and works offline. Word optional; needed only for .doc and .rtf. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 890 MB on a flash drive.</Char_Desc_450>
+      <Char_Desc_2000>Free Proofreader corrects spelling, grammar, punctuation, spacing and capital letters in Word (.doc, .docx), Rich Text (.rtf) and text (.txt) documents, one or hundreds at a time. Add files or whole folders, tick what to fix and click Start proofreading. Corrected copies go into a "corrected" folder beside the originals, which are never changed, and a report lists every change. Anything doubtful is not changed but listed under "Left for you to decide" with the likely choices. Names, words in capitals and swear words are left alone. Pause, Stop and pick up where you left off. The free checker, LanguageTool with its own Java, comes inside and runs on your computer only, so nothing you write goes online. When Microsoft Word is installed, its checker gives a second opinion. English (United States).
+
+Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 890 MB. For .doc and .rtf files, and for the copies that show each change, the portable copy uses the free LibreOffice on the same drive, never Microsoft Word. LibreOffice (Portable) Setup puts it there once for all the programs, and needs 1.5 to 3 GB more. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller, and can use Microsoft Word.
 
 Before you install: Microsoft Word is optional: without it, .docx and .txt documents are corrected by the free checker that comes with the Proofreader, and only .doc and .rtf documents need Word. Setup tells you if Word is not found. Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/proofreader-v1.1.3</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/proofreader-v1.2.0</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/proofreader.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/proofreader-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/proofreader.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/proofreader-v1.1.3/Proofreader.Setup.1.1.3.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/proofreader-v1.2.0/Free.Proofreader.Setup.1.2.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Proofreader is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Proofreader is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Proofreader is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Proofreader is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>
