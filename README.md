@@ -13,7 +13,7 @@ Each app has an **Update check** button that opens [the page with the newest ver
 |---|---|
 | [Free Video Player 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/video-player-v1.2.0) | Plays MP4, MKV, AVI, MOV and most other videos, a whole folder at a time. Full screen, skip 10 s, save a frame as a picture. |
 | [Free Music Player 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/music-player-v1.2.0) | Plays the music on your PC, about 50,000 internet radio stations, and Spotify, with big buttons and big words. Sleep timer included. |
-| [Free Book Reader 1.2.1](https://github.com/DJT1953/DJT-apps/releases/tag/book-reader-v1.2.1) | Reads EPUB, Kindle (MOBI, AZW, AZW3), PDF and text books, with a library of covers, bookmarks, notes, search and reading aloud. |
+| [Free Book Reader 1.3.0](https://github.com/DJT1953/DJT-apps/releases/tag/book-reader-v1.3.0) | Reads EPUB, Kindle (MOBI, AZW, AZW3), PDF and text books, with a library of covers, bookmarks, notes, search and reading aloud. |
 | [Free Screen Recorder 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/screen-recorder-v1.2.0) | Films your whole screen with the computer's sound and your voice into one MP4. Ctrl+Alt+R starts it from any program; Esc stops and saves. |
 | [Free Video Editor 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/video-editor-v1.2.0) | Cuts and joins videos and sound files, with volume, fades and added music, then saves a new MP4, MP3 and more. |
 | [Free Audio Editor 1.2.0](https://github.com/DJT1953/DJT-apps/releases/tag/audio-editor-v1.2.0) | Plays and edits MP3, WAV, FLAC and other sound files on a waveform: cut, copy, paste, change the voice, add effects, record, and save. |
