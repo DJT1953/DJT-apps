@@ -35,6 +35,19 @@ Each app has an **Update check** button that opens [the page with the newest ver
 | [Free PDF Editor and OCR 1.2.1](https://github.com/DJT1953/DJT-apps/releases/tag/free-pdf-editor-and-ocr-v1.2.1) | Opens, reads and changes PDFs. Reads the words on scanned pages (OCR), without the internet, so they can be found, copied and saved to Word; straightens and whitens scans; marks up with text, shapes, clouds, stamps and signatures; measures drawings; fills in forms; rearranges, crops and resizes pages; flattens markups. |
 | [LibreOffice (Portable) 26.8.2.2](https://github.com/DJT1953/DJT-apps/releases/tag/libreoffice-portable-v26.8.2.2) | Only for portable copies on a flash drive: the free office program LibreOffice, put on the drive for the apps that work with Word files. Made by The Document Foundation; not needed for an app installed on your PC. |
 
+### Learning games
+
+Spoken practice for adults working on reading and everyday money. The voices are inside, so they need no internet. You can also
+[play them in your browser](https://djt1953.github.io/office-tools-and-learning-games/).
+
+| Game and version | What it does |
+|---|---|
+| [Free Word Race 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/word-race-v1.0.0) | Hear a word, then find it, while racing a rival down the road. |
+| [Free Oval Showdown 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/oval-showdown-v1.0.0) | Match words in big and small letters on an oval track. |
+| [Free Haunted House Payday 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/haunted-house-payday-v1.0.0) | Count out dollar bills, pay the monsters and check your change. |
+| [Free Christmas Gift Run 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/christmas-gift-run-v1.0.0) | Buy Christmas gifts with bills and coins, and watch your change. |
+| [Free Menu Run 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/menu-run-v1.0.0) | Read menu words and learn where food comes from. |
+| [Free Carol Match 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/carol-match-v1.0.0) | Match real photos to words. Every match plays a note of a Christmas carol. |
 
 ## Before you install
 
@@ -60,7 +73,7 @@ Start menu entry.
 
 ## Portable: take an app along on a flash drive
 
-Every app except Free Regain File-Folder Ownership can also go on a flash drive and run on any PC with
+Every app except Free Regain File-Folder Ownership and the learning games can also go on a flash drive and run on any PC with
 Windows 10 or 11, 64-bit. Nothing is installed on that PC.
 
 1. Plug in the flash drive and double-click the same Setup.exe.
@@ -94,6 +107,9 @@ parts that come with Windows, so they have no `licenses` folder.
 
 Free Song Cleaner, Free Music Player, Free Photo Stitcher, Free Voice Photo-Vid Renamer and Free Perpetual Calendar are free software under the GNU GPL (version 3 or later). Their source code is a zip on each of their release pages; Free Song Cleaner and Free Music Player also install it in their `source` folder. Free PDF Editor and OCR is free software under the GNU AGPL (version 3 or later), as PyMuPDF, which it is built on, is; its source code is a zip on its release page too.
 
+The learning games' voices were made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache License 2.0), their lettering has the SIL Open
+Font License, and Free Carol Match's photos keep their own licenses, listed in its Photo credits. The texts come with each game.
+
 LibreOffice is made by The Document Foundation and its volunteers, and LibreOffice is their trademark. It is
 free software under the Mozilla Public License 2.0; its source code is at
 [download.documentfoundation.org](https://download.documentfoundation.org/libreoffice/src/26.8.2/). DJThomas only put
@@ -101,6 +117,6 @@ the portable copy together from its program files.
 
 ## For download sites
 
-Each app has a PAD file (Portable Application Description 4.0) in the [`pad`](pad) folder,
+Each app except the learning games has a PAD file (Portable Application Description 4.0) in the [`pad`](pad) folder,
 with screenshots and icons in [`images`](images). Download sites may list the apps and
 offer the unchanged Setup.exe files.
