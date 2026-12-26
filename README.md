@@ -43,7 +43,7 @@ Spoken practice for adults working on reading and everyday money. The voices are
 | Game and version | What it does |
 |---|---|
 | [Free Word Race 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/word-race-v1.0.0) | Hear a word, then find it, while racing a rival down the road. |
-| [Free Oval Showdown 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/oval-showdown-v1.0.0) | Match words in big and small letters on an oval track. |
+| [Free Oval Showdown 1.0.1](https://github.com/DJT1953/DJT-apps/releases/tag/oval-showdown-v1.0.1) | Match words in big and small letters on an oval track. |
 | [Free Haunted House Payday 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/haunted-house-payday-v1.0.0) | Count out dollar bills, pay the monsters and check your change. |
 | [Free Christmas Gift Run 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/christmas-gift-run-v1.0.0) | Buy Christmas gifts with bills and coins, and watch your change. |
 | [Free Menu Run 1.0.0](https://github.com/DJT1953/DJT-apps/releases/tag/menu-run-v1.0.0) | Read menu words and learn where food comes from. |
