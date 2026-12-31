@@ -22,23 +22,23 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Budget Planner</Program_Name>
-    <Program_Version>1.4.1</Program_Version>
+    <Program_Version>1.4.2</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
     <Program_Release_Day>31</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
-    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>First release.</Program_Change_Info>
+    <Program_Change_Info>New: it starts empty, and Open lists the budgets you saved before. Clearer words: every title, button and note starts with a capital letter.</Program_Change_Info>
     <Program_Category_Class>Business::Accounting &amp; Finance</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 150 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>40163045</File_Size_Bytes>
-      <File_Size_K>39222</File_Size_K>
-      <File_Size_MB>38.30</File_Size_MB>
+      <File_Size_Bytes>40172915</File_Size_Bytes>
+      <File_Size_K>39231</File_Size_K>
+      <File_Size_MB>38.31</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -51,7 +51,7 @@
       <Char_Desc_80>Shows whether your income covers the bills, and what you could trim.</Char_Desc_80>
       <Char_Desc_250>Type your pay and your bills and see what is left, a month and a year. It flags amounts that look high or low, shows what happens if the overtime stops, and helps you trim. Save it to Excel with working formulas. Everything stays on your PC.</Char_Desc_250>
       <Char_Desc_450>Type your pay and your bills and see what is left, a month and a year. It flags amounts that look high or low, shows what happens if the overtime stops, and helps you trim. Save it to Excel with working formulas. Everything stays on your PC. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 150 MB on a flash drive.</Char_Desc_450>
-      <Char_Desc_2000>Free Budget Planner shows whether the money that comes in covers the bills, a month and a year. Type a paycheck from the pay stub, or just the take-home pay; add overtime, per diem, side jobs and seasonal work. Up to four households, each with up to 10 jobs or other incomes. It can estimate federal and state tax. Every usual expense is listed and starts at 0. The results flag amounts that look high or low, and show which bills are not covered if the overtime stops. Trim shows what a cut would save, and What's next looks at an emergency fund, debts, savings and retirement. Print it, or save it as PDF or as an Excel file: change a yellow cell there and the rest follows. Everything stays on your PC, and all it needs is included. It is a planning tool: it gives no money or tax advice, and taxes are estimates.
+      <Char_Desc_2000>Free Budget Planner shows whether the money that comes in covers the bills, a month and a year. Type a paycheck from the pay stub, or just the take-home pay; add overtime, per diem, side jobs and seasonal work. Up to four households, each with up to 10 jobs or other incomes. It can estimate federal and state tax. Every usual expense is listed and starts at 0. The results flag amounts that look high or low, and show which bills are not covered if the overtime stops. Trim shows what a cut would save, and What's Next looks at an emergency fund, debts, savings and retirement. Print it, or save it as PDF or as an Excel file: change a yellow cell there and the rest follows. Everything stays on your PC, and all it needs is included. It is a planning tool: it gives no money or tax advice, and taxes are estimates.
 
 Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 150 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
@@ -60,13 +60,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/budget-planner-v1.4.1</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/budget-planner-v1.4.2</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/budget-planner.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/budget-planner-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/budget-planner.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/budget-planner-v1.4.1/Free.Budget.Planner.Setup.1.4.1.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/budget-planner-v1.4.2/Free.Budget.Planner.Setup.1.4.2.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>

@@ -22,7 +22,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Voice Photo-Vid Renamer</Program_Name>
-    <Program_Version>1.1.2</Program_Version>
+    <Program_Version>1.1.3</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
     <Program_Release_Day>31</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: a sound could freeze it when it stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Clearer words: every title, button and note starts with a capital letter. New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: a sound could freeze it when it stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>System Utilities::File &amp; Disk Management</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 760 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>68092004</File_Size_Bytes>
-      <File_Size_K>66496</File_Size_K>
-      <File_Size_MB>64.94</File_Size_MB>
+      <File_Size_Bytes>68078928</File_Size_Bytes>
+      <File_Size_K>66483</File_Size_K>
+      <File_Size_MB>64.93</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -51,7 +51,7 @@
       <Char_Desc_80>Say each photo's or video's new name while you see it; songs get spoken titles.</Char_Desc_80>
       <Char_Desc_250>Pick the first photo, video or song in a folder, say its new name and say Done; the next one opens. Spoken dates become numerals. Big buttons, Undo, and speech read on this PC. The 483 MB speech reader downloads once.</Char_Desc_250>
       <Char_Desc_450>Pick the first photo, video or song in a folder, say its new name and say Done; the next one opens. Spoken dates become numerals. Big buttons, Undo, and speech read on this PC. The 483 MB speech reader downloads once. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 760 MB on a flash drive.</Char_Desc_450>
-      <Char_Desc_2000>Free Voice Photo-Vid Renamer renames your pictures, camera RAW photos and videos by voice, one at a time, while you look at each one. Pick the first file in a folder; it shows big on the left, you say its new name, pause, and say Done. The file is renamed and the next one opens by itself. You can type too. Say a date the way you normally would and it is written with numerals, year first (1941-05-10), so files sort by date; seven other styles are offered. Codes said one letter at a time are joined (zero five V one becomes 05V1), and "change ABC to XYZ" changes a word in many file names at once. For songs (MP3, M4A, WMA, FLAC, WAV and more), what you say becomes the title inside the file, and its name stays as it is. Every step also has a big worded button, a second click from a shaky hand is ignored, and Undo works even after the program is closed and opened again. Phone pictures' partner files (Live Photo videos, edit notes) keep their names paired. Works with HEIC, JPG, PNG, TIFF, WebP, Canon, Nikon and Sony RAW, MP4, MOV, AVI, MKV and more, on the PC or a flash drive. Speech is understood on this computer by NVIDIA's free Parakeet reader, downloaded once (483 MB); after that it works without the internet and nothing you say leaves the PC. Needs a microphone. English only.
+      <Char_Desc_2000>Free Voice Photo-Vid Renamer renames your pictures, camera RAW photos and videos by voice, one at a time, while you look at each one. Pick the first file in a folder; it shows big on the left, you say its new name, pause, and say Done. The file is renamed and the next one opens by itself. You can type too. Say a date the way you normally would and it is written with numerals, year first (1941-05-10), so files sort by date; seven other styles are offered. Codes said one letter at a time are joined (zero five V one becomes 05V1), and "Change ABC To XYZ" changes a word in many file names at once. For songs (MP3, M4A, WMA, FLAC, WAV and more), what you say becomes the title inside the file, and its name stays as it is. Every step also has a big worded button, a second click from a shaky hand is ignored, and Undo works even after the program is closed and opened again. Phone pictures' partner files (Live Photo videos, edit notes) keep their names paired. Works with HEIC, JPG, PNG, TIFF, WebP, Canon, Nikon and Sony RAW, MP4, MOV, AVI, MKV and more, on the PC or a flash drive. Speech is understood on this computer by NVIDIA's free Parakeet reader, downloaded once (483 MB); after that it works without the internet and nothing you say leaves the PC. Needs a microphone. English only.
 
 Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 760 MB, with the speech reader it downloads the first time (480 MB). On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
@@ -60,13 +60,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/voice-photo-vid-renamer-v1.1.2</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/voice-photo-vid-renamer-v1.1.3</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/voice-photo-vid-renamer.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/voice-photo-vid-renamer-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/voice-photo-vid-renamer.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/voice-photo-vid-renamer-v1.1.2/Free.Voice.Photo-Vid.Renamer.Setup.1.1.2.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/voice-photo-vid-renamer-v1.1.3/Free.Voice.Photo-Vid.Renamer.Setup.1.1.3.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
