@@ -44,12 +44,12 @@ Spoken practice for adults working on reading and everyday money. The voices are
 
 | Setup | Game and version | What it does |
 |---|---|---|
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/word-race-v1.0.3/Free.Word.Race.Setup.1.0.3.exe) | [Free Word Race 1.0.3](https://github.com/DJT1953/DJT-apps/releases/tag/word-race-v1.0.3) | Hear a word, then find it, while racing a rival down the road. |
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/oval-showdown-v1.0.4/Free.Oval.Showdown.Setup.1.0.4.exe) | [Free Oval Showdown 1.0.4](https://github.com/DJT1953/DJT-apps/releases/tag/oval-showdown-v1.0.4) | Match words in big and small letters on an oval track. |
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/haunted-house-payday-v1.0.3/Free.Haunted.House.Payday.Setup.1.0.3.exe) | [Free Haunted House Payday 1.0.3](https://github.com/DJT1953/DJT-apps/releases/tag/haunted-house-payday-v1.0.3) | Count out dollar bills, pay the monsters and check your change. |
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/christmas-gift-run-v1.0.3/Free.Christmas.Gift.Run.Setup.1.0.3.exe) | [Free Christmas Gift Run 1.0.3](https://github.com/DJT1953/DJT-apps/releases/tag/christmas-gift-run-v1.0.3) | Buy Christmas gifts with bills and coins, and watch your change. |
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/menu-run-v1.0.3/Free.Menu.Run.Setup.1.0.3.exe) | [Free Menu Run 1.0.3](https://github.com/DJT1953/DJT-apps/releases/tag/menu-run-v1.0.3) | Read menu words and learn where food comes from. |
-| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/carol-match-v1.0.3/Free.Carol.Match.Setup.1.0.3.exe) | [Free Carol Match 1.0.3](https://github.com/DJT1953/DJT-apps/releases/tag/carol-match-v1.0.3) | Match real photos to words. Every match plays a note of a Christmas carol. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/word-race-v1.1.0/Free.Word.Race.Setup.1.1.0.exe) | [Free Word Race 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/word-race-v1.1.0) | Hear a word, then find it, while racing a rival down the road. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/oval-showdown-v1.1.0/Free.Oval.Showdown.Setup.1.1.0.exe) | [Free Oval Showdown 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/oval-showdown-v1.1.0) | Match words in big and small letters on an oval track. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/haunted-house-payday-v1.0.4/Free.Haunted.House.Payday.Setup.1.0.4.exe) | [Free Haunted House Payday 1.0.4](https://github.com/DJT1953/DJT-apps/releases/tag/haunted-house-payday-v1.0.4) | Count out dollar bills, pay the monsters and check your change. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/christmas-gift-run-v1.0.4/Free.Christmas.Gift.Run.Setup.1.0.4.exe) | [Free Christmas Gift Run 1.0.4](https://github.com/DJT1953/DJT-apps/releases/tag/christmas-gift-run-v1.0.4) | Buy Christmas gifts with bills and coins, and watch your change. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/menu-run-v1.1.0/Free.Menu.Run.Setup.1.1.0.exe) | [Free Menu Run 1.1.0](https://github.com/DJT1953/DJT-apps/releases/tag/menu-run-v1.1.0) | Read menu words and learn where food comes from. |
+| [**Download**](https://github.com/DJT1953/DJT-apps/releases/download/carol-match-v1.0.4/Free.Carol.Match.Setup.1.0.4.exe) | [Free Carol Match 1.0.4](https://github.com/DJT1953/DJT-apps/releases/tag/carol-match-v1.0.4) | Match real photos to words. Every match plays a note of a Christmas carol. |
 
 ## Before You Install
 
