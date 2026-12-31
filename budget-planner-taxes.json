@@ -1,0 +1,3126 @@
+{
+ "program": "Free Budget Planner tax rates",
+ "format": 1,
+ "date": "2026-12-28",
+ "names": {
+  "AL": "Alabama",
+  "AK": "Alaska",
+  "AZ": "Arizona",
+  "AR": "Arkansas",
+  "CA": "California",
+  "CO": "Colorado",
+  "CT": "Connecticut",
+  "DE": "Delaware",
+  "DC": "District of Columbia",
+  "FL": "Florida",
+  "GA": "Georgia",
+  "HI": "Hawaii",
+  "ID": "Idaho",
+  "IL": "Illinois",
+  "IN": "Indiana",
+  "IA": "Iowa",
+  "KS": "Kansas",
+  "KY": "Kentucky",
+  "LA": "Louisiana",
+  "ME": "Maine",
+  "MD": "Maryland",
+  "MA": "Massachusetts",
+  "MI": "Michigan",
+  "MN": "Minnesota",
+  "MS": "Mississippi",
+  "MO": "Missouri",
+  "MT": "Montana",
+  "NE": "Nebraska",
+  "NV": "Nevada",
+  "NH": "New Hampshire",
+  "NJ": "New Jersey",
+  "NM": "New Mexico",
+  "NY": "New York",
+  "NC": "North Carolina",
+  "ND": "North Dakota",
+  "OH": "Ohio",
+  "OK": "Oklahoma",
+  "OR": "Oregon",
+  "PA": "Pennsylvania",
+  "RI": "Rhode Island",
+  "SC": "South Carolina",
+  "SD": "South Dakota",
+  "TN": "Tennessee",
+  "TX": "Texas",
+  "UT": "Utah",
+  "VT": "Vermont",
+  "VA": "Virginia",
+  "WA": "Washington",
+  "WV": "West Virginia",
+  "WI": "Wisconsin",
+  "WY": "Wyoming"
+ },
+ "local": {
+  "AL": "some cities and counties",
+  "CO": "a few cities, a flat amount a month",
+  "DE": "Wilmington",
+  "IN": "every county",
+  "IA": "many school districts",
+  "KY": "many cities and counties",
+  "MD": "every county and Baltimore",
+  "MI": "some cities",
+  "MO": "Kansas City and St. Louis",
+  "NY": "New York City and Yonkers",
+  "OH": "many cities and school districts",
+  "OR": "Portland and some transit districts",
+  "PA": "most towns and school districts",
+  "WV": "some cities, a flat amount a week"
+ },
+ "years": {
+  "2026": {
+   "federal": {
+    "off": {
+     "single": 16100,
+     "joint": 32200,
+     "head": 24150
+    },
+    "rates": {
+     "single": [
+      [0, 10.0],
+      [12400, 12.0],
+      [50400, 22.0],
+      [105700, 24.0],
+      [201775, 32.0],
+      [256225, 35.0],
+      [640600, 37.0]
+     ],
+     "joint": [
+      [0, 10.0],
+      [24800, 12.0],
+      [100800, 22.0],
+      [211400, 24.0],
+      [403550, 32.0],
+      [512450, 35.0],
+      [768700, 37.0]
+     ],
+     "head": [
+      [0, 10.0],
+      [17700, 12.0],
+      [67450, 22.0],
+      [105700, 24.0],
+      [201750, 32.0],
+      [256200, 35.0],
+      [640600, 37.0]
+     ]
+    },
+    "child_credit": 2200,
+    "child_credit_from": {
+     "single": 200000,
+     "joint": 400000,
+     "head": 200000
+    },
+    "overtime_most": {
+     "single": 12500,
+     "joint": 25000,
+     "head": 12500
+    },
+    "overtime_from": {
+     "single": 150000,
+     "joint": 300000,
+     "head": 150000
+    },
+    "senior_off": 6000,
+    "senior_from": {
+     "single": 75000,
+     "joint": 150000,
+     "head": 75000
+    },
+    "social_security": 6.2,
+    "social_security_most": 184500,
+    "medicare": 1.45,
+    "medicare_more": 0.9,
+    "medicare_more_from": {
+     "single": 200000,
+     "joint": 250000,
+     "head": 200000
+    },
+    "source": "IRS Rev. Proc. 2025-32",
+    "older_off": {
+     "single": 2050,
+     "joint": 1650,
+     "head": 2050
+    }
+   },
+   "states": {
+    "AK": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Alaska Department of Labor and Workforce Development",
+     "also": [
+      ["AK unemployment insurance (employee share, 0.5%)", 0.5]
+     ]
+    },
+    "AL": {
+     "off": {
+      "single": 4000,
+      "joint": 8000,
+      "head": 5500
+     },
+     "source": "Alabama Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [500, 4.0],
+       [3000, 5.0]
+      ],
+      "joint": [
+       [0, 2.0],
+       [1000, 4.0],
+       [6000, 5.0]
+      ],
+      "head": [
+       [0, 2.0],
+       [500, 4.0],
+       [3000, 5.0]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 100, null]
+      ],
+      "joint": [
+       [0, 100, null]
+      ],
+      "head": [
+       [0, 100, null]
+      ]
+     },
+     "child_off": 500
+    },
+    "AR": {
+     "off": {
+      "single": 2470,
+      "joint": 4940,
+      "head": 2470
+     },
+     "source": "Arkansas Department of Finance and Administration",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [4799, 3.7]
+      ],
+      "joint": [
+       [0, 2.0],
+       [4799, 3.7]
+      ],
+      "head": [
+       [0, 2.0],
+       [4799, 3.7]
+      ]
+     },
+     "credit": {
+      "single": 29,
+      "joint": 58,
+      "head": 29
+     },
+     "child_credit": 29
+    },
+    "AZ": {
+     "rates": {
+      "single": [
+       [0, 2.5]
+      ],
+      "joint": [
+       [0, 2.5]
+      ],
+      "head": [
+       [0, 2.5]
+      ]
+     },
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Arizona Revised Statutes 43-1011(A)(9)",
+     "credit": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "child_credit": 125
+    },
+    "CA": {
+     "off": {
+      "single": 5900,
+      "joint": 11800,
+      "head": 11800
+     },
+     "source": "California Franchise Tax Board",
+     "rates": {
+      "single": [
+       [0, 1.0],
+       [11456, 2.0],
+       [27157, 4.0],
+       [42861, 6.0],
+       [59498, 8.0],
+       [75197, 9.3],
+       [384109, 10.3],
+       [460927, 11.3],
+       [768213, 12.3],
+       [1000000, 13.3]
+      ],
+      "joint": [
+       [0, 1.0],
+       [22912, 2.0],
+       [54314, 4.0],
+       [85722, 6.0],
+       [118996, 8.0],
+       [150394, 9.3],
+       [768218, 10.3],
+       [921854, 11.3],
+       [1000000, 12.3],
+       [1536426, 13.3]
+      ],
+      "head": [
+       [0, 1.0],
+       [22927, 2.0],
+       [54316, 4.0],
+       [70018, 6.0],
+       [86654, 8.0],
+       [102356, 9.3],
+       [522385, 10.3],
+       [626864, 11.3],
+       [1000000, 12.3],
+       [1044771, 13.3]
+      ]
+     },
+     "credit": {
+      "single": 153,
+      "joint": 306,
+      "head": 153
+     },
+     "child_credit": 153
+    },
+    "CO": {
+     "rates": {
+      "single": [
+       [0, 4.4]
+      ],
+      "joint": [
+       [0, 4.4]
+      ],
+      "head": [
+       [0, 4.4]
+      ]
+     },
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Colorado Department of Revenue",
+     "also": [
+      ["CO Paid Family & Medical Leave (FAMLI, employee share 0.44%)", 0.44]
+     ]
+    },
+    "CT": {
+     "off": {
+      "single": 15000,
+      "joint": 24000,
+      "head": 19000
+     },
+     "source": "Connecticut Department of Revenue Services",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [10000, 4.5],
+       [50000, 5.5],
+       [100000, 6.0],
+       [200000, 6.5],
+       [250000, 6.9],
+       [500000, 6.99]
+      ],
+      "joint": [
+       [0, 2.0],
+       [20000, 4.5],
+       [100000, 5.5],
+       [200000, 6.0],
+       [400000, 6.5],
+       [500000, 6.9],
+       [1000000, 6.99]
+      ],
+      "head": [
+       [0, 2.0],
+       [16000, 4.5],
+       [80000, 5.5],
+       [160000, 6.0],
+       [320000, 6.5],
+       [400000, 6.9],
+       [800000, 6.99]
+      ]
+     },
+     "off_down": {
+      "single": [30000, 100],
+      "joint": [48000, 100],
+      "head": [38000, 100]
+     }
+    },
+    "DC": {
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "DC Code \u00a747-1801.04",
+     "rates": {
+      "single": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ],
+      "joint": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ],
+      "head": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ]
+     }
+    },
+    "DE": {
+     "off": {
+      "single": 3250,
+      "joint": 6500,
+      "head": 3250
+     },
+     "source": "Delaware Division of Revenue",
+     "rates": {
+      "single": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ],
+      "joint": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ],
+      "head": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ]
+     },
+     "credit": {
+      "single": 110,
+      "joint": 220,
+      "head": 110
+     },
+     "child_credit": 110
+    },
+    "FL": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Florida Department of Revenue"
+    },
+    "GA": {
+     "off": {
+      "single": 15000,
+      "joint": 30000,
+      "head": 15000
+     },
+     "source": "Georgia Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 4.99]
+      ],
+      "joint": [
+       [0, 4.99]
+      ],
+      "head": [
+       [0, 4.99]
+      ]
+     },
+     "child_off": 4000
+    },
+    "HI": {
+     "rates": {
+      "single": [
+       [0, 1.4],
+       [9600, 3.2],
+       [14400, 5.5],
+       [19200, 6.4],
+       [24000, 6.8],
+       [36000, 7.2],
+       [48000, 7.6],
+       [125000, 7.9],
+       [175000, 8.25],
+       [225000, 9.0],
+       [275000, 10.0],
+       [325000, 11.0]
+      ],
+      "joint": [
+       [0, 1.4],
+       [19200, 3.2],
+       [28800, 5.5],
+       [38400, 6.4],
+       [48000, 6.8],
+       [72000, 7.2],
+       [96000, 7.6],
+       [250000, 7.9],
+       [350000, 8.25],
+       [450000, 9.0],
+       [550000, 10.0],
+       [650000, 11.0]
+      ],
+      "head": [
+       [0, 1.4],
+       [14400, 3.2],
+       [21600, 5.5],
+       [28800, 6.4],
+       [36000, 6.8],
+       [54000, 7.2],
+       [72000, 7.6],
+       [187500, 7.9],
+       [262500, 8.25],
+       [337500, 9.0],
+       [412500, 10.0],
+       [487500, 11.0]
+      ]
+     },
+     "off": {
+      "single": 9144,
+      "joint": 18288,
+      "head": 13144
+     },
+     "source": "Act 24, Session Laws of Hawaii 2026 (S.B. 3125, C.D. 2), section 2 amending HRS 235-51",
+     "child_off": 1144
+    },
+    "IA": {
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Iowa Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.8]
+      ],
+      "joint": [
+       [0, 3.8]
+      ],
+      "head": [
+       [0, 3.8]
+      ]
+     },
+     "credit": {
+      "single": 40,
+      "joint": 80,
+      "head": 40
+     },
+     "child_credit": 40
+    },
+    "ID": {
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Idaho State Tax Commission",
+     "rates": {
+      "single": [
+       [0, 0],
+       [4811, 5.3]
+      ],
+      "joint": [
+       [0, 0],
+       [9622, 5.3]
+      ],
+      "head": [
+       [0, 0],
+       [9622, 5.3]
+      ]
+     }
+    },
+    "IL": {
+     "rates": {
+      "single": [
+       [0, 4.95]
+      ],
+      "joint": [
+       [0, 4.95]
+      ],
+      "head": [
+       [0, 4.95]
+      ]
+     },
+     "off": {
+      "single": 2925,
+      "joint": 5850,
+      "head": 2925
+     },
+     "source": "Illinois Department of Revenue",
+     "child_off": 2925
+    },
+    "IN": {
+     "off": {
+      "single": 1000,
+      "joint": 2000,
+      "head": 1500
+     },
+     "source": "Indiana Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 2.95]
+      ],
+      "joint": [
+       [0, 2.95]
+      ],
+      "head": [
+       [0, 2.95]
+      ]
+     },
+     "child_off": 2500
+    },
+    "KS": {
+     "rates": {
+      "single": [
+       [0, 5.2],
+       [23000, 5.58]
+      ],
+      "joint": [
+       [0, 5.2],
+       [46000, 5.58]
+      ],
+      "head": [
+       [0, 5.2],
+       [23000, 5.58]
+      ]
+     },
+     "off": {
+      "single": 12765,
+      "joint": 26560,
+      "head": 17660
+     },
+     "source": "Kansas Statutes 79-32,110",
+     "child_off": 2320
+    },
+    "KY": {
+     "off": {
+      "single": 3360,
+      "joint": 3360,
+      "head": 3360
+     },
+     "source": "Kentucky Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.5]
+      ],
+      "joint": [
+       [0, 3.5]
+      ],
+      "head": [
+       [0, 3.5]
+      ]
+     }
+    },
+    "LA": {
+     "rates": {
+      "single": [
+       [0, 3.0]
+      ],
+      "joint": [
+       [0, 3.0]
+      ],
+      "head": [
+       [0, 3.0]
+      ]
+     },
+     "off": {
+      "single": 12838,
+      "joint": 25676,
+      "head": 25676
+     },
+     "source": "Louisiana Department of Revenue"
+    },
+    "MA": {
+     "rates": {
+      "single": [
+       [0, 5.0],
+       [1107750, 9.0]
+      ],
+      "joint": [
+       [0, 5.0],
+       [1107750, 9.0]
+      ],
+      "head": [
+       [0, 5.0],
+       [1107750, 9.0]
+      ]
+     },
+     "off": {
+      "single": 4400,
+      "joint": 8800,
+      "head": 6800
+     },
+     "source": "Mass.gov tax rates page",
+     "child_off": 1000,
+     "also": [
+      ["MA Paid Family & Medical Leave (employee share, up to 0.46%)", 0.46]
+     ]
+    },
+    "MD": {
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [100000, 5.0],
+       [125000, 5.25],
+       [150000, 5.5],
+       [250000, 5.75],
+       [500000, 6.25],
+       [1000000, 6.5]
+      ],
+      "joint": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [150000, 5.0],
+       [175000, 5.25],
+       [225000, 5.5],
+       [300000, 5.75],
+       [600000, 6.25],
+       [1200000, 6.5]
+      ],
+      "head": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [150000, 5.0],
+       [175000, 5.25],
+       [225000, 5.5],
+       [300000, 5.75],
+       [600000, 6.25],
+       [1200000, 6.5]
+      ]
+     },
+     "off": {
+      "single": 6600,
+      "joint": 13250,
+      "head": 10050
+     },
+     "source": "Comptroller of Maryland, Maryland Income Tax Rates and Brackets (KB0010014)",
+     "child_off": 3200
+    },
+    "ME": {
+     "off": {
+      "single": 21000,
+      "joint": 42000,
+      "head": 28850
+     },
+     "source": "Maine Revenue Services, 2026 Individual Income Tax Rates (revised May 20, 2026)",
+     "rates": {
+      "single": [
+       [0, 5.8],
+       [27400, 6.75],
+       [64850, 7.15],
+       [1000000, 9.15]
+      ],
+      "joint": [
+       [0, 5.8],
+       [54850, 6.75],
+       [129750, 7.15],
+       [1500000, 9.15]
+      ],
+      "head": [
+       [0, 5.8],
+       [41100, 6.75],
+       [97300, 7.15],
+       [1500000, 9.15]
+      ]
+     },
+     "child_credit": 305
+    },
+    "MI": {
+     "off": {
+      "single": 5900,
+      "joint": 11800,
+      "head": 5900
+     },
+     "source": "Michigan Department of Treasury",
+     "rates": {
+      "single": [
+       [0, 4.25]
+      ],
+      "joint": [
+       [0, 4.25]
+      ],
+      "head": [
+       [0, 4.25]
+      ]
+     },
+     "child_off": 5900
+    },
+    "MN": {
+     "rates": {
+      "single": [
+       [0, 5.35],
+       [33310, 6.8],
+       [109430, 7.85],
+       [203150, 9.85]
+      ],
+      "joint": [
+       [0, 5.35],
+       [48700, 6.8],
+       [193480, 7.85],
+       [337930, 9.85]
+      ],
+      "head": [
+       [0, 5.35],
+       [41010, 6.8],
+       [164800, 7.85],
+       [270060, 9.85]
+      ]
+     },
+     "off": {
+      "single": 15300,
+      "joint": 30600,
+      "head": 23000
+     },
+     "source": "Minnesota Department of Revenue",
+     "child_off": 5300,
+     "also": [
+      ["Minnesota Paid Leave (employee share)", 0.44]
+     ]
+    },
+    "MO": {
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Tax Foundation",
+     "rates": {
+      "single": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ],
+      "joint": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ],
+      "head": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 35.0, 5000],
+       [25001, 25.0, 5000],
+       [50001, 15.0, 5000],
+       [100001, 5.0, 5000]
+      ],
+      "joint": [
+       [0, 35.0, 10000],
+       [25001, 25.0, 10000],
+       [50001, 15.0, 10000],
+       [100001, 5.0, 10000]
+      ],
+      "head": [
+       [0, 35.0, 5000],
+       [25001, 25.0, 5000],
+       [50001, 15.0, 5000],
+       [100001, 5.0, 5000]
+      ]
+     }
+    },
+    "MS": {
+     "rates": {
+      "single": [
+       [0, 0],
+       [10000, 4.0]
+      ],
+      "joint": [
+       [0, 0],
+       [10000, 4.0]
+      ],
+      "head": [
+       [0, 0],
+       [10000, 4.0]
+      ]
+     },
+     "off": {
+      "single": 8300,
+      "joint": 16600,
+      "head": 11400
+     },
+     "source": "Mississippi Department of Revenue",
+     "child_off": 1500
+    },
+    "MT": {
+     "rates": {
+      "single": [
+       [0, 4.7],
+       [47500, 5.65]
+      ],
+      "joint": [
+       [0, 4.7],
+       [95000, 5.65]
+      ],
+      "head": [
+       [0, 4.7],
+       [71250, 5.65]
+      ]
+     },
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "Montana Department of Revenue"
+    },
+    "NC": {
+     "rates": {
+      "single": [
+       [0, 3.99]
+      ],
+      "joint": [
+       [0, 3.99]
+      ],
+      "head": [
+       [0, 3.99]
+      ]
+     },
+     "off": {
+      "single": 12750,
+      "joint": 25500,
+      "head": 19125
+     },
+     "source": "NC Office of State Budget and Management"
+    },
+    "ND": {
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "North Dakota Office of State Tax Commissioner, 2026 Form ND-1ES",
+     "rates": {
+      "single": [
+       [0, 0],
+       [49575, 1.95],
+       [250400, 2.5]
+      ],
+      "joint": [
+       [0, 0],
+       [82800, 1.95],
+       [304850, 2.5]
+      ],
+      "head": [
+       [0, 0],
+       [66400, 1.95],
+       [277600, 2.5]
+      ]
+     }
+    },
+    "NE": {
+     "rates": {
+      "single": [
+       [0, 2.46],
+       [4130, 3.51],
+       [24760, 4.55]
+      ],
+      "joint": [
+       [0, 2.46],
+       [8250, 3.51],
+       [49530, 4.55]
+      ],
+      "head": [
+       [0, 2.46],
+       [7700, 3.51],
+       [39620, 4.55]
+      ]
+     },
+     "off": {
+      "single": 8850,
+      "joint": 17700,
+      "head": 12950
+     },
+     "source": "Nebraska Department of Revenue",
+     "credit": {
+      "single": 176,
+      "joint": 352,
+      "head": 176
+     },
+     "child_credit": 176
+    },
+    "NH": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "New Hampshire Department of Revenue Administration"
+    },
+    "NJ": {
+     "rates": {
+      "single": [
+       [0, 1.4],
+       [20000, 1.75],
+       [35000, 3.5],
+       [40000, 5.525],
+       [75000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ],
+      "joint": [
+       [0, 1.4],
+       [20000, 1.75],
+       [50000, 2.45],
+       [70000, 3.5],
+       [80000, 5.525],
+       [150000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ],
+      "head": [
+       [0, 1.4],
+       [20000, 1.75],
+       [50000, 2.45],
+       [70000, 3.5],
+       [80000, 5.525],
+       [150000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ]
+     },
+     "off": {
+      "single": 1000,
+      "joint": 2000,
+      "head": 1000
+     },
+     "source": "NJ Division of Employer Accounts",
+     "child_off": 1500,
+     "also": [
+      ["NJ unemployment + workforce funds (0.425%)", 0.425],
+      ["NJ temporary disability (0.19%)", 0.19],
+      ["NJ family leave insurance (0.23%)", 0.23]
+     ]
+    },
+    "NM": {
+     "rates": {
+      "single": [
+       [0, 1.5],
+       [5500, 3.2],
+       [16500, 4.3],
+       [33500, 4.7],
+       [66500, 4.9],
+       [210000, 5.9]
+      ],
+      "joint": [
+       [0, 1.5],
+       [8000, 3.2],
+       [25000, 4.3],
+       [50000, 4.7],
+       [100000, 4.9],
+       [315000, 5.9]
+      ],
+      "head": [
+       [0, 1.5],
+       [8000, 3.2],
+       [25000, 4.3],
+       [50000, 4.7],
+       [100000, 4.9],
+       [315000, 5.9]
+      ]
+     },
+     "off": {
+      "single": 16100,
+      "joint": 32200,
+      "head": 24150
+     },
+     "source": "New Mexico Taxation and Revenue Department"
+    },
+    "NV": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Nevada Department of Taxation"
+    },
+    "NY": {
+     "off": {
+      "single": 8000,
+      "joint": 16050,
+      "head": 11200
+     },
+     "source": "New York Tax Law \u00a7601 (2026 rate schedules)",
+     "rates": {
+      "single": [
+       [0, 3.9],
+       [8500, 4.4],
+       [11700, 5.15],
+       [13900, 5.4],
+       [80650, 5.9],
+       [215400, 6.85],
+       [1077550, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ],
+      "joint": [
+       [0, 3.9],
+       [17150, 4.4],
+       [23600, 5.15],
+       [27900, 5.4],
+       [161550, 5.9],
+       [323200, 6.85],
+       [2155350, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ],
+      "head": [
+       [0, 3.9],
+       [12800, 4.4],
+       [17650, 5.15],
+       [20900, 5.4],
+       [107650, 5.9],
+       [269300, 6.85],
+       [1616450, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ]
+     },
+     "child_off": 1000
+    },
+    "OH": {
+     "off": {
+      "single": 2400,
+      "joint": 4800,
+      "head": 2400
+     },
+     "source": "Ohio Revised Code 5747.02",
+     "rates": {
+      "single": [
+       [0, 0],
+       [26050, 2.75]
+      ],
+      "joint": [
+       [0, 0],
+       [26050, 2.75]
+      ],
+      "head": [
+       [0, 0],
+       [26050, 2.75]
+      ]
+     },
+     "child_off": 2400,
+     "plus": [26050, 332]
+    },
+    "OK": {
+     "rates": {
+      "single": [
+       [0, 0],
+       [3750, 2.5],
+       [4900, 3.5],
+       [7200, 4.5]
+      ],
+      "joint": [
+       [0, 0],
+       [7500, 2.5],
+       [9800, 3.5],
+       [14400, 4.5]
+      ],
+      "head": [
+       [0, 0],
+       [7500, 2.5],
+       [9800, 3.5],
+       [14400, 4.5]
+      ]
+     },
+     "off": {
+      "single": 7350,
+      "joint": 14700,
+      "head": 10350
+     },
+     "source": "Oklahoma Legislature",
+     "child_off": 1000
+    },
+    "OR": {
+     "off": {
+      "single": 2900,
+      "joint": 5800,
+      "head": 4650
+     },
+     "source": "Oregon Department of Revenue, Publication OR-ESTIMATE (2026)",
+     "rates": {
+      "single": [
+       [0, 4.75],
+       [4550, 6.75],
+       [11400, 8.75],
+       [125000, 9.9]
+      ],
+      "joint": [
+       [0, 4.75],
+       [9100, 6.75],
+       [22800, 8.75],
+       [250000, 9.9]
+      ],
+      "head": [
+       [0, 4.75],
+       [9100, 6.75],
+       [22800, 8.75],
+       [250000, 9.9]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 100, 8750],
+       [125000, 100, 7000],
+       [130000, 100, 5250],
+       [135000, 100, 3500],
+       [140000, 100, 1750]
+      ],
+      "joint": [
+       [0, 100, 8750],
+       [250000, 100, 7000],
+       [260000, 100, 5250],
+       [270000, 100, 3500],
+       [280000, 100, 1750]
+      ],
+      "head": [
+       [0, 100, 8750],
+       [250000, 100, 7000],
+       [260000, 100, 5250],
+       [270000, 100, 3500],
+       [280000, 100, 1750]
+      ]
+     },
+     "child_credit": 260,
+     "credit": {
+      "single": 260,
+      "joint": 520,
+      "head": 260
+     }
+    },
+    "PA": {
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Pennsylvania Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.07]
+      ],
+      "joint": [
+       [0, 3.07]
+      ],
+      "head": [
+       [0, 3.07]
+      ]
+     },
+     "retirement_taxed": true
+    },
+    "RI": {
+     "off": {
+      "single": 16450,
+      "joint": 33400,
+      "head": 22050
+     },
+     "source": "Rhode Island Division of Taxation, ADV 2025-22 (tax year 2026 inflation adjustments)",
+     "rates": {
+      "single": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99]
+      ],
+      "joint": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99]
+      ],
+      "head": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99]
+      ]
+     },
+     "child_off": 5250
+    },
+    "SC": {
+     "rates": {
+      "single": [
+       [0, 1.99],
+       [30000, 5.21]
+      ],
+      "joint": [
+       [0, 1.99],
+       [30000, 5.21]
+      ],
+      "head": [
+       [0, 1.99],
+       [30000, 5.21]
+      ]
+     },
+     "off": {
+      "single": 15000,
+      "joint": 30000,
+      "head": 22500
+     },
+     "source": "South Carolina Department of Revenue",
+     "child_off": 5040,
+     "off_down": {
+      "single": [40000, 27.2727],
+      "joint": [80000, 27.2727],
+      "head": [60000, 27.2727]
+     }
+    },
+    "SD": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "South Dakota Department of Revenue"
+    },
+    "TN": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Tennessee Department of Revenue"
+    },
+    "TX": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Texas Constitution, Art. 8, Sec. 24-a"
+    },
+    "UT": {
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Utah Code 59-10-104 and 59-10-1018; 2026 TC-40 instructions (draft)",
+     "rates": {
+      "single": [
+       [0, 4.45]
+      ],
+      "joint": [
+       [0, 4.45]
+      ],
+      "head": [
+       [0, 4.45]
+      ]
+     },
+     "credit": {
+      "single": 966.0,
+      "joint": 1932.0,
+      "head": 1449.0
+     },
+     "credit_down": {
+      "single": [18696, 1.3],
+      "joint": [37392, 1.3],
+      "head": [28045, 1.3]
+     }
+    },
+    "VA": {
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ],
+      "joint": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ],
+      "head": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ]
+     },
+     "off": {
+      "single": 9680,
+      "joint": 19360,
+      "head": 9680
+     },
+     "source": "Code of Virginia \u00a7 58.1-320",
+     "child_off": 930
+    },
+    "VT": {
+     "off": {
+      "single": 12950,
+      "joint": 25900,
+      "head": 16750
+     },
+     "source": "Vermont Department of Taxes, 2026 Form IN-114 Instructions (preliminary 2026 rates)",
+     "rates": {
+      "single": [
+       [0, 3.35],
+       [50750, 6.6],
+       [122850, 7.6],
+       [256300, 8.75]
+      ],
+      "joint": [
+       [0, 3.35],
+       [84700, 6.6],
+       [204750, 7.6],
+       [312050, 8.75]
+      ],
+      "head": [
+       [0, 3.35],
+       [68000, 6.6],
+       [175500, 7.6],
+       [284150, 8.75]
+      ]
+     },
+     "child_off": 5300
+    },
+    "WA": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Washington ESD",
+     "also": [
+      ["WA Paid Family & Medical Leave (employee share)", 0.8072],
+      ["WA Cares Fund (long-term care, 0.58%)", 0.58]
+     ]
+    },
+    "WI": {
+     "off": {
+      "single": 14660,
+      "joint": 27240,
+      "head": 18730
+     },
+     "source": "Wisconsin Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.5],
+       [15110, 4.4],
+       [51950, 5.3],
+       [332720, 7.65]
+      ],
+      "joint": [
+       [0, 3.5],
+       [20150, 4.4],
+       [69260, 5.3],
+       [443630, 7.65]
+      ],
+      "head": [
+       [0, 3.5],
+       [15110, 4.4],
+       [51950, 5.3],
+       [332720, 7.65]
+      ]
+     },
+     "off_down": {
+      "single": [20120, 12.0],
+      "joint": [29040, 19.778],
+      "head": [20120, 22.515]
+     },
+     "child_off": 700
+    },
+    "WV": {
+     "off": {
+      "single": 2000,
+      "joint": 4000,
+      "head": 2000
+     },
+     "source": "West Virginia State Tax Division",
+     "rates": {
+      "single": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ],
+      "joint": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ],
+      "head": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ]
+     },
+     "child_off": 2000
+    },
+    "WY": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Wyoming Legislative Service Office (2021 policy brief)"
+    }
+   }
+  },
+  "2027": {
+   "federal": {
+    "off": {
+     "single": 16600,
+     "joint": 33200,
+     "head": 24925
+    },
+    "rates": {
+     "single": [
+      [0, 10.0],
+      [12800, 12.0],
+      [52025, 22.0],
+      [109125, 24.0],
+      [208325, 32.0],
+      [264550, 35.0],
+      [661375, 37.0]
+     ],
+     "joint": [
+      [0, 10.0],
+      [25600, 12.0],
+      [104050, 22.0],
+      [218250, 24.0],
+      [416650, 32.0],
+      [529100, 35.0],
+      [793650, 37.0]
+     ],
+     "head": [
+      [0, 10.0],
+      [18250, 12.0],
+      [69650, 22.0],
+      [109100, 24.0],
+      [208300, 32.0],
+      [264550, 35.0],
+      [661350, 37.0]
+     ]
+    },
+    "child_credit": 2300,
+    "child_credit_from": {
+     "single": 200000,
+     "joint": 400000,
+     "head": 200000
+    },
+    "overtime_most": {
+     "single": 12500,
+     "joint": 25000,
+     "head": 12500
+    },
+    "overtime_from": {
+     "single": 150000,
+     "joint": 300000,
+     "head": 150000
+    },
+    "senior_off": 6000,
+    "senior_from": {
+     "single": 75000,
+     "joint": 150000,
+     "head": 75000
+    },
+    "social_security": 6.2,
+    "social_security_most": 192300,
+    "medicare": 1.45,
+    "medicare_more": 0.9,
+    "medicare_more_from": {
+     "single": 200000,
+     "joint": 250000,
+     "head": 200000
+    },
+    "source": "IRS Rev. Proc. 2026-35",
+    "older_off": {
+     "single": 2100,
+     "joint": 1700,
+     "head": 2100
+    }
+   },
+   "states": {
+    "AK": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Alaska Department of Labor and Workforce Development",
+     "also": [
+      ["AK unemployment insurance (employee share, 0.5%)", 0.5]
+     ]
+    },
+    "AL": {
+     "off": {
+      "single": 4000,
+      "joint": 8000,
+      "head": 5500
+     },
+     "source": "Alabama Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [500, 4.0],
+       [3000, 5.0]
+      ],
+      "joint": [
+       [0, 2.0],
+       [1000, 4.0],
+       [6000, 5.0]
+      ],
+      "head": [
+       [0, 2.0],
+       [500, 4.0],
+       [3000, 5.0]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 100, null]
+      ],
+      "joint": [
+       [0, 100, null]
+      ],
+      "head": [
+       [0, 100, null]
+      ]
+     },
+     "child_off": 500,
+     "old": true
+    },
+    "AR": {
+     "off": {
+      "single": 2470,
+      "joint": 4940,
+      "head": 2470
+     },
+     "source": "Arkansas Department of Finance and Administration",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [4799, 3.7]
+      ],
+      "joint": [
+       [0, 2.0],
+       [4799, 3.7]
+      ],
+      "head": [
+       [0, 2.0],
+       [4799, 3.7]
+      ]
+     },
+     "credit": {
+      "single": 29,
+      "joint": 58,
+      "head": 29
+     },
+     "child_credit": 29,
+     "old": true
+    },
+    "AZ": {
+     "rates": {
+      "single": [
+       [0, 2.5]
+      ],
+      "joint": [
+       [0, 2.5]
+      ],
+      "head": [
+       [0, 2.5]
+      ]
+     },
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Arizona Revised Statutes 43-1011(A)(9)",
+     "credit": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "child_credit": 125
+    },
+    "CA": {
+     "off": {
+      "single": 5900,
+      "joint": 11800,
+      "head": 11800
+     },
+     "source": "California Franchise Tax Board",
+     "rates": {
+      "single": [
+       [0, 1.0],
+       [11456, 2.0],
+       [27157, 4.0],
+       [42861, 6.0],
+       [59498, 8.0],
+       [75197, 9.3],
+       [384109, 10.3],
+       [460927, 11.3],
+       [768213, 12.3],
+       [1000000, 13.3]
+      ],
+      "joint": [
+       [0, 1.0],
+       [22912, 2.0],
+       [54314, 4.0],
+       [85722, 6.0],
+       [118996, 8.0],
+       [150394, 9.3],
+       [768218, 10.3],
+       [921854, 11.3],
+       [1000000, 12.3],
+       [1536426, 13.3]
+      ],
+      "head": [
+       [0, 1.0],
+       [22927, 2.0],
+       [54316, 4.0],
+       [70018, 6.0],
+       [86654, 8.0],
+       [102356, 9.3],
+       [522385, 10.3],
+       [626864, 11.3],
+       [1000000, 12.3],
+       [1044771, 13.3]
+      ]
+     },
+     "credit": {
+      "single": 153,
+      "joint": 306,
+      "head": 153
+     },
+     "child_credit": 153,
+     "old": true
+    },
+    "CO": {
+     "rates": {
+      "single": [
+       [0, 3.7],
+       [25000, 4.2],
+       [100000, 4.4],
+       [500000, 7.4],
+       [750000, 7.9],
+       [1000000, 8.4]
+      ],
+      "joint": [
+       [0, 3.7],
+       [25000, 4.2],
+       [100000, 4.4],
+       [500000, 7.4],
+       [750000, 7.9],
+       [1000000, 8.4]
+      ],
+      "head": [
+       [0, 3.7],
+       [25000, 4.2],
+       [100000, 4.4],
+       [500000, 7.4],
+       [750000, 7.9],
+       [1000000, 8.4]
+      ]
+     },
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Colorado Legislative Council Staff",
+     "also": [
+      ["CO Paid Family & Medical Leave (FAMLI, employee share 0.43%)", 0.43]
+     ]
+    },
+    "CT": {
+     "off": {
+      "single": 15000,
+      "joint": 24000,
+      "head": 19000
+     },
+     "source": "Connecticut Department of Revenue Services",
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [10000, 4.5],
+       [50000, 5.5],
+       [100000, 6.0],
+       [200000, 6.5],
+       [250000, 6.9],
+       [500000, 6.99]
+      ],
+      "joint": [
+       [0, 2.0],
+       [20000, 4.5],
+       [100000, 5.5],
+       [200000, 6.0],
+       [400000, 6.5],
+       [500000, 6.9],
+       [1000000, 6.99]
+      ],
+      "head": [
+       [0, 2.0],
+       [16000, 4.5],
+       [80000, 5.5],
+       [160000, 6.0],
+       [320000, 6.5],
+       [400000, 6.9],
+       [800000, 6.99]
+      ]
+     },
+     "off_down": {
+      "single": [30000, 100],
+      "joint": [48000, 100],
+      "head": [38000, 100]
+     },
+     "old": true
+    },
+    "DC": {
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "DC Code \u00a747-1801.04",
+     "rates": {
+      "single": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ],
+      "joint": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ],
+      "head": [
+       [0, 4.0],
+       [10000, 6.0],
+       [40000, 6.5],
+       [60000, 8.5],
+       [250000, 9.25],
+       [500000, 9.75],
+       [1000000, 10.75]
+      ]
+     },
+     "old": true
+    },
+    "DE": {
+     "off": {
+      "single": 3250,
+      "joint": 6500,
+      "head": 3250
+     },
+     "source": "Delaware Division of Revenue",
+     "rates": {
+      "single": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ],
+      "joint": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ],
+      "head": [
+       [0, 0],
+       [2000, 2.2],
+       [5000, 3.9],
+       [10000, 4.8],
+       [20000, 5.2],
+       [25000, 5.55],
+       [60000, 6.6]
+      ]
+     },
+     "credit": {
+      "single": 110,
+      "joint": 220,
+      "head": 110
+     },
+     "child_credit": 110,
+     "old": true
+    },
+    "FL": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Florida Department of Revenue"
+    },
+    "GA": {
+     "off": {
+      "single": 15000,
+      "joint": 30000,
+      "head": 15000
+     },
+     "source": "Georgia Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 4.99]
+      ],
+      "joint": [
+       [0, 4.99]
+      ],
+      "head": [
+       [0, 4.99]
+      ]
+     },
+     "child_off": 4000,
+     "old": true
+    },
+    "HI": {
+     "rates": {
+      "single": [
+       [0, 1.4],
+       [14400, 2.5],
+       [19200, 5.0],
+       [24000, 6.4],
+       [36000, 6.8],
+       [48000, 7.2],
+       [125000, 7.6],
+       [175000, 8.25],
+       [225000, 9.0],
+       [275000, 10.0],
+       [325000, 11.0],
+       [500000, 13.0]
+      ],
+      "joint": [
+       [0, 1.4],
+       [28800, 2.5],
+       [38400, 5.0],
+       [48000, 6.4],
+       [72000, 6.8],
+       [96000, 7.2],
+       [250000, 7.6],
+       [350000, 8.25],
+       [450000, 9.0],
+       [550000, 10.0],
+       [650000, 11.0],
+       [1000000, 13.0]
+      ],
+      "head": [
+       [0, 1.4],
+       [21600, 2.5],
+       [28800, 5.0],
+       [36000, 6.4],
+       [54000, 6.8],
+       [72000, 7.2],
+       [187500, 7.6],
+       [262500, 8.25],
+       [337500, 9.0],
+       [412500, 10.0],
+       [487500, 11.0],
+       [750000, 13.0]
+      ]
+     },
+     "off": {
+      "single": 9144,
+      "joint": 18288,
+      "head": 13144
+     },
+     "source": "Act 24, Session Laws of Hawaii 2026 (S.B. 3125, C.D. 2), section 2 amending HRS 235-51",
+     "child_off": 1144
+    },
+    "IA": {
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Iowa Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.8]
+      ],
+      "joint": [
+       [0, 3.8]
+      ],
+      "head": [
+       [0, 3.8]
+      ]
+     },
+     "credit": {
+      "single": 40,
+      "joint": 80,
+      "head": 40
+     },
+     "child_credit": 40,
+     "old": true
+    },
+    "ID": {
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Idaho State Tax Commission",
+     "rates": {
+      "single": [
+       [0, 0],
+       [4811, 5.3]
+      ],
+      "joint": [
+       [0, 0],
+       [9622, 5.3]
+      ],
+      "head": [
+       [0, 0],
+       [9622, 5.3]
+      ]
+     },
+     "old": true
+    },
+    "IL": {
+     "rates": {
+      "single": [
+       [0, 4.95]
+      ],
+      "joint": [
+       [0, 4.95]
+      ],
+      "head": [
+       [0, 4.95]
+      ]
+     },
+     "off": {
+      "single": 3025,
+      "joint": 6050,
+      "head": 3025
+     },
+     "source": "Illinois Department of Revenue",
+     "child_off": 3025
+    },
+    "IN": {
+     "off": {
+      "single": 1000,
+      "joint": 2000,
+      "head": 1500
+     },
+     "source": "Indiana Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 2.9]
+      ],
+      "joint": [
+       [0, 2.9]
+      ],
+      "head": [
+       [0, 2.9]
+      ]
+     },
+     "child_off": 2500
+    },
+    "KS": {
+     "rates": {
+      "single": [
+       [0, 5.2],
+       [23000, 5.58]
+      ],
+      "joint": [
+       [0, 5.2],
+       [46000, 5.58]
+      ],
+      "head": [
+       [0, 5.2],
+       [23000, 5.58]
+      ]
+     },
+     "off": {
+      "single": 12765,
+      "joint": 26560,
+      "head": 17660
+     },
+     "source": "Kansas Statutes 79-32,110",
+     "child_off": 2320
+    },
+    "KY": {
+     "off": {
+      "single": 3360,
+      "joint": 3360,
+      "head": 3360
+     },
+     "source": "Kentucky Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.5]
+      ],
+      "joint": [
+       [0, 3.5]
+      ],
+      "head": [
+       [0, 3.5]
+      ]
+     },
+     "old": true
+    },
+    "LA": {
+     "rates": {
+      "single": [
+       [0, 3.0]
+      ],
+      "joint": [
+       [0, 3.0]
+      ],
+      "head": [
+       [0, 3.0]
+      ]
+     },
+     "off": {
+      "single": 12838,
+      "joint": 25676,
+      "head": 25676
+     },
+     "source": "Louisiana Department of Revenue",
+     "old": true
+    },
+    "MA": {
+     "rates": {
+      "single": [
+       [0, 5.0],
+       [1143700, 9.0]
+      ],
+      "joint": [
+       [0, 5.0],
+       [1143700, 9.0]
+      ],
+      "head": [
+       [0, 5.0],
+       [1143700, 9.0]
+      ]
+     },
+     "off": {
+      "single": 4400,
+      "joint": 8800,
+      "head": 6800
+     },
+     "source": "Mass.gov tax rates page",
+     "child_off": 1000,
+     "also": [
+      ["MA Paid Family & Medical Leave (employee share, up to 0.46%)", 0.46]
+     ]
+    },
+    "MD": {
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [100000, 5.0],
+       [125000, 5.25],
+       [150000, 5.5],
+       [250000, 5.75],
+       [500000, 6.25],
+       [1000000, 6.5]
+      ],
+      "joint": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [150000, 5.0],
+       [175000, 5.25],
+       [225000, 5.5],
+       [300000, 5.75],
+       [600000, 6.25],
+       [1200000, 6.5]
+      ],
+      "head": [
+       [0, 2.0],
+       [1000, 3.0],
+       [2000, 4.0],
+       [3000, 4.75],
+       [150000, 5.0],
+       [175000, 5.25],
+       [225000, 5.5],
+       [300000, 5.75],
+       [600000, 6.25],
+       [1200000, 6.5]
+      ]
+     },
+     "off": {
+      "single": 6700,
+      "joint": 13450,
+      "head": 10250
+     },
+     "source": "Comptroller of Maryland, Maryland Income Tax Rates and Brackets (KB0010014)",
+     "child_off": 3200,
+     "old": true,
+     "also": [
+      ["MD Family and Medical Leave Insurance (FAMLI, employee share 0.45%)", 0.45]
+     ]
+    },
+    "ME": {
+     "off": {
+      "single": 21000,
+      "joint": 42000,
+      "head": 28850
+     },
+     "source": "Maine Revenue Services, 2026 Individual Income Tax Rates (revised May 20, 2026)",
+     "rates": {
+      "single": [
+       [0, 5.8],
+       [27400, 6.75],
+       [64850, 7.15],
+       [1000000, 9.15]
+      ],
+      "joint": [
+       [0, 5.8],
+       [54850, 6.75],
+       [129750, 7.15],
+       [1500000, 9.15]
+      ],
+      "head": [
+       [0, 5.8],
+       [41100, 6.75],
+       [97300, 7.15],
+       [1500000, 9.15]
+      ]
+     },
+     "child_credit": 305,
+     "old": true
+    },
+    "MI": {
+     "off": {
+      "single": 5900,
+      "joint": 11800,
+      "head": 5900
+     },
+     "source": "Michigan Department of Treasury",
+     "rates": {
+      "single": [
+       [0, 4.25]
+      ],
+      "joint": [
+       [0, 4.25]
+      ],
+      "head": [
+       [0, 4.25]
+      ]
+     },
+     "child_off": 5900,
+     "old": true
+    },
+    "MN": {
+     "rates": {
+      "single": [
+       [0, 5.35],
+       [34390, 6.8],
+       [112980, 7.85],
+       [209740, 9.85]
+      ],
+      "joint": [
+       [0, 5.35],
+       [50280, 6.8],
+       [199750, 7.85],
+       [348890, 9.85]
+      ],
+      "head": [
+       [0, 5.35],
+       [42340, 6.8],
+       [170140, 7.85],
+       [278810, 9.85]
+      ]
+     },
+     "off": {
+      "single": 15800,
+      "joint": 31600,
+      "head": 23750
+     },
+     "source": "Minnesota Department of Revenue",
+     "child_off": 5500,
+     "also": [
+      ["Minnesota Paid Leave (employee share)", 0.44]
+     ]
+    },
+    "MO": {
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Tax Foundation",
+     "rates": {
+      "single": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ],
+      "joint": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ],
+      "head": [
+       [0, 0],
+       [1348, 2.0],
+       [2696, 2.5],
+       [4044, 3.0],
+       [5392, 3.5],
+       [6740, 4.0],
+       [8088, 4.5],
+       [9436, 4.7]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 35.0, 5000],
+       [25001, 25.0, 5000],
+       [50001, 15.0, 5000],
+       [100001, 5.0, 5000]
+      ],
+      "joint": [
+       [0, 35.0, 10000],
+       [25001, 25.0, 10000],
+       [50001, 15.0, 10000],
+       [100001, 5.0, 10000]
+      ],
+      "head": [
+       [0, 35.0, 5000],
+       [25001, 25.0, 5000],
+       [50001, 15.0, 5000],
+       [100001, 5.0, 5000]
+      ]
+     },
+     "old": true
+    },
+    "MS": {
+     "rates": {
+      "single": [
+       [0, 0],
+       [10000, 3.75]
+      ],
+      "joint": [
+       [0, 0],
+       [10000, 3.75]
+      ],
+      "head": [
+       [0, 0],
+       [10000, 3.75]
+      ]
+     },
+     "off": {
+      "single": 8300,
+      "joint": 16600,
+      "head": 11400
+     },
+     "source": "Mississippi Department of Revenue",
+     "child_off": 1500
+    },
+    "MT": {
+     "rates": {
+      "single": [
+       [0, 4.7],
+       [65000, 5.4]
+      ],
+      "joint": [
+       [0, 4.7],
+       [130000, 5.4]
+      ],
+      "head": [
+       [0, 4.7],
+       [97500, 5.4]
+      ]
+     },
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "Montana Department of Revenue"
+    },
+    "NC": {
+     "rates": {
+      "single": [
+       [0, 3.49]
+      ],
+      "joint": [
+       [0, 3.49]
+      ],
+      "head": [
+       [0, 3.49]
+      ]
+     },
+     "off": {
+      "single": 12750,
+      "joint": 25500,
+      "head": 19125
+     },
+     "source": "NC Office of State Budget and Management"
+    },
+    "ND": {
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "North Dakota Office of State Tax Commissioner, 2026 Form ND-1ES",
+     "rates": {
+      "single": [
+       [0, 0],
+       [49575, 1.95],
+       [250400, 2.5]
+      ],
+      "joint": [
+       [0, 0],
+       [82800, 1.95],
+       [304850, 2.5]
+      ],
+      "head": [
+       [0, 0],
+       [66400, 1.95],
+       [277600, 2.5]
+      ]
+     },
+     "old": true
+    },
+    "NE": {
+     "rates": {
+      "single": [
+       [0, 2.46],
+       [4270, 3.51],
+       [25570, 3.99]
+      ],
+      "joint": [
+       [0, 2.46],
+       [8520, 3.51],
+       [51150, 3.99]
+      ],
+      "head": [
+       [0, 2.46],
+       [7960, 3.51],
+       [40910, 3.99]
+      ]
+     },
+     "off": {
+      "single": 9100,
+      "joint": 18200,
+      "head": 13400
+     },
+     "source": "Nebraska Department of Revenue",
+     "credit": {
+      "single": 181,
+      "joint": 362,
+      "head": 181
+     },
+     "child_credit": 181
+    },
+    "NH": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "New Hampshire Department of Revenue Administration"
+    },
+    "NJ": {
+     "rates": {
+      "single": [
+       [0, 1.4],
+       [20000, 1.75],
+       [35000, 3.5],
+       [40000, 5.525],
+       [75000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ],
+      "joint": [
+       [0, 1.4],
+       [20000, 1.75],
+       [50000, 2.45],
+       [70000, 3.5],
+       [80000, 5.525],
+       [150000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ],
+      "head": [
+       [0, 1.4],
+       [20000, 1.75],
+       [50000, 2.45],
+       [70000, 3.5],
+       [80000, 5.525],
+       [150000, 6.37],
+       [500000, 8.97],
+       [1000000, 10.75]
+      ]
+     },
+     "off": {
+      "single": 1000,
+      "joint": 2000,
+      "head": 1000
+     },
+     "source": "NJ Division of Employer Accounts",
+     "child_off": 1500,
+     "also": [
+      ["NJ unemployment + workforce funds (0.425%)", 0.425],
+      ["NJ temporary disability (0.24%)", 0.24],
+      ["NJ family leave insurance (0.24%)", 0.24]
+     ]
+    },
+    "NM": {
+     "rates": {
+      "single": [
+       [0, 1.5],
+       [5500, 3.2],
+       [16500, 4.3],
+       [33500, 4.7],
+       [66500, 4.9],
+       [210000, 5.9]
+      ],
+      "joint": [
+       [0, 1.5],
+       [8000, 3.2],
+       [25000, 4.3],
+       [50000, 4.7],
+       [100000, 4.9],
+       [315000, 5.9]
+      ],
+      "head": [
+       [0, 1.5],
+       [8000, 3.2],
+       [25000, 4.3],
+       [50000, 4.7],
+       [100000, 4.9],
+       [315000, 5.9]
+      ]
+     },
+     "off": {
+      "single": 16600,
+      "joint": 33200,
+      "head": 24925
+     },
+     "source": "New Mexico Taxation and Revenue Department"
+    },
+    "NV": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Nevada Department of Taxation"
+    },
+    "NY": {
+     "off": {
+      "single": 8000,
+      "joint": 16050,
+      "head": 11200
+     },
+     "source": "New York Tax Law \u00a7601 (2026 rate schedules)",
+     "rates": {
+      "single": [
+       [0, 3.8],
+       [8500, 4.3],
+       [11700, 5.05],
+       [13900, 5.3],
+       [80650, 5.8],
+       [215400, 6.85],
+       [1077550, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ],
+      "joint": [
+       [0, 3.8],
+       [17150, 4.3],
+       [23600, 5.05],
+       [27900, 5.3],
+       [161550, 5.8],
+       [323200, 6.85],
+       [2155350, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ],
+      "head": [
+       [0, 3.8],
+       [12800, 4.3],
+       [17650, 5.05],
+       [20900, 5.3],
+       [107650, 5.8],
+       [269300, 6.85],
+       [1616450, 9.65],
+       [5000000, 10.3],
+       [25000000, 10.9]
+      ]
+     },
+     "child_off": 1000,
+     "old": true
+    },
+    "OH": {
+     "off": {
+      "single": 2400,
+      "joint": 4800,
+      "head": 2400
+     },
+     "source": "Ohio Revised Code 5747.02",
+     "rates": {
+      "single": [
+       [0, 0],
+       [26050, 2.75]
+      ],
+      "joint": [
+       [0, 0],
+       [26050, 2.75]
+      ],
+      "head": [
+       [0, 0],
+       [26050, 2.75]
+      ]
+     },
+     "child_off": 2400,
+     "plus": [26050, 332]
+    },
+    "OK": {
+     "rates": {
+      "single": [
+       [0, 0],
+       [3750, 2.5],
+       [4900, 3.5],
+       [7200, 4.5]
+      ],
+      "joint": [
+       [0, 0],
+       [7500, 2.5],
+       [9800, 3.5],
+       [14400, 4.5]
+      ],
+      "head": [
+       [0, 0],
+       [7500, 2.5],
+       [9800, 3.5],
+       [14400, 4.5]
+      ]
+     },
+     "off": {
+      "single": 7350,
+      "joint": 14700,
+      "head": 10350
+     },
+     "source": "Oklahoma Legislature",
+     "child_off": 1000
+    },
+    "OR": {
+     "off": {
+      "single": 2900,
+      "joint": 5800,
+      "head": 4650
+     },
+     "source": "Oregon Department of Revenue, Publication OR-ESTIMATE (2026)",
+     "rates": {
+      "single": [
+       [0, 4.75],
+       [4550, 6.75],
+       [11400, 8.75],
+       [125000, 9.9]
+      ],
+      "joint": [
+       [0, 4.75],
+       [9100, 6.75],
+       [22800, 8.75],
+       [250000, 9.9]
+      ],
+      "head": [
+       [0, 4.75],
+       [9100, 6.75],
+       [22800, 8.75],
+       [250000, 9.9]
+      ]
+     },
+     "federal_off": {
+      "single": [
+       [0, 100, 8750],
+       [125000, 100, 7000],
+       [130000, 100, 5250],
+       [135000, 100, 3500],
+       [140000, 100, 1750]
+      ],
+      "joint": [
+       [0, 100, 8750],
+       [250000, 100, 7000],
+       [260000, 100, 5250],
+       [270000, 100, 3500],
+       [280000, 100, 1750]
+      ],
+      "head": [
+       [0, 100, 8750],
+       [250000, 100, 7000],
+       [260000, 100, 5250],
+       [270000, 100, 3500],
+       [280000, 100, 1750]
+      ]
+     },
+     "child_credit": 260,
+     "credit": {
+      "single": 260,
+      "joint": 520,
+      "head": 260
+     },
+     "old": true
+    },
+    "PA": {
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Pennsylvania Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.07]
+      ],
+      "joint": [
+       [0, 3.07]
+      ],
+      "head": [
+       [0, 3.07]
+      ]
+     },
+     "retirement_taxed": true
+    },
+    "RI": {
+     "off": {
+      "single": 16450,
+      "joint": 33400,
+      "head": 22050
+     },
+     "source": "Rhode Island Division of Taxation, ADV 2025-22 (tax year 2026 inflation adjustments)",
+     "rates": {
+      "single": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99],
+       [1000000, 6.99]
+      ],
+      "joint": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99],
+       [1000000, 6.99]
+      ],
+      "head": [
+       [0, 3.75],
+       [82050, 4.75],
+       [186450, 5.99],
+       [1000000, 6.99]
+      ]
+     },
+     "child_off": 5250,
+     "old": true
+    },
+    "SC": {
+     "rates": {
+      "single": [
+       [0, 1.99],
+       [30970, 5.21]
+      ],
+      "joint": [
+       [0, 1.99],
+       [30970, 5.21]
+      ],
+      "head": [
+       [0, 1.99],
+       [30970, 5.21]
+      ]
+     },
+     "off": {
+      "single": 15000,
+      "joint": 30000,
+      "head": 22500
+     },
+     "source": "South Carolina Department of Revenue",
+     "child_off": 5200,
+     "off_down": {
+      "single": [40000, 27.2727],
+      "joint": [80000, 27.2727],
+      "head": [60000, 27.2727]
+     },
+     "old": true
+    },
+    "SD": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "South Dakota Department of Revenue"
+    },
+    "TN": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Tennessee Department of Revenue"
+    },
+    "TX": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Texas Constitution, Art. 8, Sec. 24-a"
+    },
+    "UT": {
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Utah Code 59-10-104 and 59-10-1018; 2026 TC-40 instructions (draft)",
+     "rates": {
+      "single": [
+       [0, 4.45]
+      ],
+      "joint": [
+       [0, 4.45]
+      ],
+      "head": [
+       [0, 4.45]
+      ]
+     },
+     "credit": {
+      "single": 996.0,
+      "joint": 1992.0,
+      "head": 1495.5
+     },
+     "credit_down": {
+      "single": [18696, 1.3],
+      "joint": [37392, 1.3],
+      "head": [28045, 1.3]
+     },
+     "old": true
+    },
+    "VA": {
+     "rates": {
+      "single": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ],
+      "joint": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ],
+      "head": [
+       [0, 2.0],
+       [3000, 3.0],
+       [5000, 5.0],
+       [17000, 5.75]
+      ]
+     },
+     "off": {
+      "single": 10130,
+      "joint": 20260,
+      "head": 10130
+     },
+     "source": "Code of Virginia \u00a7 58.1-320",
+     "child_off": 930
+    },
+    "VT": {
+     "off": {
+      "single": 12950,
+      "joint": 25900,
+      "head": 16750
+     },
+     "source": "Vermont Department of Taxes, 2026 Form IN-114 Instructions (preliminary 2026 rates)",
+     "rates": {
+      "single": [
+       [0, 3.35],
+       [50750, 6.6],
+       [122850, 7.6],
+       [256300, 8.75]
+      ],
+      "joint": [
+       [0, 3.35],
+       [84700, 6.6],
+       [204750, 7.6],
+       [312050, 8.75]
+      ],
+      "head": [
+       [0, 3.35],
+       [68000, 6.6],
+       [175500, 7.6],
+       [284150, 8.75]
+      ]
+     },
+     "child_off": 5300,
+     "old": true
+    },
+    "WA": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Washington ESD",
+     "also": [
+      ["WA Paid Family & Medical Leave (employee share)", 0.8484],
+      ["WA Cares Fund (long-term care, 0.58%)", 0.58]
+     ]
+    },
+    "WI": {
+     "off": {
+      "single": 14660,
+      "joint": 27240,
+      "head": 18730
+     },
+     "source": "Wisconsin Department of Revenue",
+     "rates": {
+      "single": [
+       [0, 3.5],
+       [15110, 4.4],
+       [51950, 5.3],
+       [332720, 7.65]
+      ],
+      "joint": [
+       [0, 3.5],
+       [20150, 4.4],
+       [69260, 5.3],
+       [443630, 7.65]
+      ],
+      "head": [
+       [0, 3.5],
+       [15110, 4.4],
+       [51950, 5.3],
+       [332720, 7.65]
+      ]
+     },
+     "off_down": {
+      "single": [20120, 12.0],
+      "joint": [29040, 19.778],
+      "head": [20120, 22.515]
+     },
+     "child_off": 700,
+     "old": true
+    },
+    "WV": {
+     "off": {
+      "single": 2000,
+      "joint": 4000,
+      "head": 2000
+     },
+     "source": "West Virginia State Tax Division",
+     "rates": {
+      "single": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ],
+      "joint": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ],
+      "head": [
+       [0, 2.11],
+       [10000, 2.81],
+       [25000, 3.16],
+       [40000, 4.22],
+       [60000, 4.58]
+      ]
+     },
+     "child_off": 2000,
+     "old": true
+    },
+    "WY": {
+     "rates": {
+      "single": [],
+      "joint": [],
+      "head": []
+     },
+     "off": {
+      "single": 0,
+      "joint": 0,
+      "head": 0
+     },
+     "source": "Wyoming Legislative Service Office (2021 policy brief)"
+    }
+   }
+  }
+ },
+ "credits": "Federal: IRS Rev. Proc. 2025-32 and 2026-35, Social Security Administration. States: the states' own tax offices; Paydate Map (paydatemap.com/data), CC BY 4.0, changed in form; Tax Foundation."
+}
