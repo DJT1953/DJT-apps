@@ -22,9 +22,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Photo Stitcher</Program_Name>
-    <Program_Version>1.1.0</Program_Version>
+    <Program_Version>1.1.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>25</Program_Release_Day>
+    <Program_Release_Day>31</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Clearer words: the Adjust window says Rotate where it said Turn. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Graphic Apps::Editors</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 190 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>48044424</File_Size_Bytes>
-      <File_Size_K>46918</File_Size_K>
-      <File_Size_MB>45.82</File_Size_MB>
+      <File_Size_Bytes>48096618</File_Size_Bytes>
+      <File_Size_K>46969</File_Size_K>
+      <File_Size_MB>45.87</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -51,7 +51,7 @@
       <Char_Desc_80>Joins overlapping photos into one big panorama, in any order and any direction.</Char_Desc_80>
       <Char_Desc_250>Pick overlapping photos in any order: side by side, top to bottom, or in rows and columns. Photo Stitcher finds the matching details, joins them, evens out the brightness, hides the seams and trims the ragged edges. Your photos are never changed.</Char_Desc_250>
       <Char_Desc_450>Pick overlapping photos in any order: side by side, top to bottom, or in rows and columns. Photo Stitcher finds the matching details, joins them, evens out the brightness, hides the seams and trims the ragged edges. Your photos are never changed. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 190 MB on a flash drive.</Char_Desc_450>
-      <Char_Desc_2000>Free Photo Stitcher joins overlapping photos into one big picture, a panorama, the way Microsoft's Image Composite Editor used to. Add photos or a whole folder, in any order: the program works out where each one goes, whether they sit side by side, top to bottom, or in rows and columns. Pick the kind of photos (taken by turning the camera, or flat things such as documents, maps and walls scanned or shot in parts) and click Stitch. It finds the matching details, evens out the brightness between photos, hides the seams and trims the ragged black edges to a clean rectangle. Any photo that doesn't fit is named, with the reason. A clock shows the progress and Cancel stops at once. An optional Adjust window turns and straightens it, squares up a slanted view by dragging 4 corner dots, crops it and makes it smaller, saving a separate adjusted copy. Save as JPG, PNG or TIFF. Opens JPG, PNG, TIFF, BMP, WebP and iPhone HEIC photos. The original photos are never changed. Everything it needs is included.
+      <Char_Desc_2000>Free Photo Stitcher joins overlapping photos into one big picture, a panorama, the way Microsoft's Image Composite Editor used to. Add photos or a whole folder, in any order: the program works out where each one goes, whether they sit side by side, top to bottom, or in rows and columns. Pick the kind of photos (taken by turning the camera, or flat things such as documents, maps and walls scanned or shot in parts) and click Stitch. It finds the matching details, evens out the brightness between photos, hides the seams and trims the ragged black edges to a clean rectangle. Any photo that doesn't fit is named, with the reason. A clock shows the progress and Cancel stops at once. An optional Adjust window rotates and straightens it, squares up a slanted view by dragging 4 corner dots, crops it and makes it smaller, saving a separate adjusted copy. Save as JPG, PNG or TIFF. Opens JPG, PNG, TIFF, BMP, WebP and iPhone HEIC photos. The original photos are never changed. Everything it needs is included.
 
 Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 190 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
@@ -60,13 +60,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/photo-stitcher-v1.1.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/photo-stitcher-v1.1.1</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/photo-stitcher.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/photo-stitcher-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/photo-stitcher.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/photo-stitcher-v1.1.0/Free.Photo.Stitcher.Setup.1.1.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/photo-stitcher-v1.1.1/Free.Photo.Stitcher.Setup.1.1.1.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>

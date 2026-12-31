@@ -22,9 +22,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Proofreader</Program_Name>
-    <Program_Version>1.2.0</Program_Version>
+    <Program_Version>1.2.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>25</Program_Release_Day>
+    <Program_Release_Day>31</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: closing it in the middle looked frozen; now it says it is saving your place. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: closing it in the middle looked frozen; now it says it is saving your place. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Business::Office Suites &amp; Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Word optional, needed only for .doc and .rtf. Portable: 890 MB</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>289485391</File_Size_Bytes>
-      <File_Size_K>282701</File_Size_K>
-      <File_Size_MB>276.07</File_Size_MB>
+      <File_Size_Bytes>289504433</File_Size_Bytes>
+      <File_Size_K>282719</File_Size_K>
+      <File_Size_MB>276.09</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -60,13 +60,13 @@ Before you install: Microsoft Word is optional: without it, .docx and .txt docum
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/proofreader-v1.2.0</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/proofreader-v1.2.1</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/proofreader.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/proofreader-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/proofreader.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/proofreader-v1.2.0/Free.Proofreader.Setup.1.2.0.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/proofreader-v1.2.1/Free.Proofreader.Setup.1.2.1.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
