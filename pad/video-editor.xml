@@ -22,23 +22,23 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Video Editor</Program_Name>
-    <Program_Version>1.2.3</Program_Version>
-    <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>31</Program_Release_Day>
-    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Version>1.2.4</Program_Version>
+    <Program_Release_Month>01</Program_Release_Month>
+    <Program_Release_Day>01</Program_Release_Day>
+    <Program_Release_Year>2027</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
     <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Clearer words: every title, button and note starts with a capital letter. New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: it could freeze when a video stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Newer built-in parts, such as Python 3.14.11. Clearer words: every title, button and note starts with a capital letter. New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. Fixed: it could freeze when a video stopped. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Audio &amp; Multimedia::Video Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 270 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>74730524</File_Size_Bytes>
-      <File_Size_K>72979</File_Size_K>
-      <File_Size_MB>71.27</File_Size_MB>
+      <File_Size_Bytes>73400612</File_Size_Bytes>
+      <File_Size_K>71680</File_Size_K>
+      <File_Size_MB>70.00</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -60,13 +60,13 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/video-editor-v1.2.3</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/video-editor-v1.2.4</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/video-editor.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/video-editor-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/video-editor.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/video-editor-v1.2.3/Free.Video.Editor.Setup.1.2.3.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/video-editor-v1.2.4/Free.Video.Editor.Setup.1.2.4.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
