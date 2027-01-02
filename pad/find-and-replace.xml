@@ -70,7 +70,7 @@ Before you install: Microsoft Word (not included) is needed for Word (.docx, .do
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Free Find and Replace is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Free Find and Replace is free and comes with no warranty. Use it at your own risk. It uses only parts that come with Windows, so it brings no other licenses.</EULA>
+    <Distribution_Permissions>Free Find and Replace is free to use and to share, unchanged and free of charge. It may not be changed or sold. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Find and Replace is free and comes with no warranty. Use it at your own risk. It is free to use and to share, unchanged and free of charge. It may not be changed or sold. It uses only parts that come with Windows, so it brings no other licenses.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

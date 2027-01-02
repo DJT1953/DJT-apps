@@ -70,7 +70,7 @@ Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Free Voice Photo-Vid Renamer is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Free Voice Photo-Vid Renamer is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Voice Photo-Vid Renamer is free software under the GNU GPL, version 3 or later: you may share and change it under that license. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Voice Photo-Vid Renamer is free and comes with no warranty. Use it at your own risk. It is free software under the GNU GPL, version 3 or later: you may share and change it under that license. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>

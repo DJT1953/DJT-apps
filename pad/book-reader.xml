@@ -22,7 +22,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Book Reader</Program_Name>
-    <Program_Version>1.3.4</Program_Version>
+    <Program_Version>1.3.5</Program_Version>
     <Program_Release_Month>01</Program_Release_Month>
     <Program_Release_Day>01</Program_Release_Day>
     <Program_Release_Year>2027</Program_Release_Year>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Newer built-in parts, such as Python 3.14.11. Clearer words: every title, button and note starts with a capital letter. New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: a small tick box, My Reading, decides whether the program keeps what you were reading: your place, bookmarks, highlights and last book. Without the tick nothing of it stays for the next person, and it asks before anything is lost. Places kept by an earlier version stay. Fixed: a bookmark could land in the wrong book when another book was opened quickly. From 1.2.1: closing the question about folders inside a book folder no longer takes books off the list. From 1.2.0: it now asks where your books are instead of looking by itself, and asks before it looks in folders inside a folder. New: Remove Folder. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Clearer words: the Help button is called How To Use, as in the other programs. Newer built-in parts, such as Python 3.14.11. Clearer words: every title, button and note starts with a capital letter. New: lists and pages scroll with a finger on a touch screen, and taps on buttons, boxes and lists work as clicks do. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. New: a small tick box, My Reading, decides whether the program keeps what you were reading: your place, bookmarks, highlights and last book. Without the tick nothing of it stays for the next person, and it asks before anything is lost. Places kept by an earlier version stay. Fixed: a bookmark could land in the wrong book when another book was opened quickly. From 1.2.1: closing the question about folders inside a book folder no longer takes books off the list. From 1.2.0: it now asks where your books are instead of looking by itself, and asks before it looks in folders inside a folder. New: Remove Folder. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. There it uses the free LibreOffice, never Microsoft Word. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>Home &amp; Hobby::Other</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit. Word optional, only for Word copies. Portable: 940 MB</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>157931775</File_Size_Bytes>
-      <File_Size_K>154230</File_Size_K>
-      <File_Size_MB>150.62</File_Size_MB>
+      <File_Size_Bytes>157907251</File_Size_Bytes>
+      <File_Size_K>154206</File_Size_K>
+      <File_Size_MB>150.59</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -60,17 +60,17 @@ Before you install: Microsoft Word is optional: it is only used to save a copy o
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/book-reader-v1.3.4</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/book-reader-v1.3.5</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/book-reader.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/book-reader-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/book-reader.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/book-reader-v1.3.4/Free.Book.Reader.Setup.1.3.4.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/book-reader-v1.3.5/Free.Book.Reader.Setup.1.3.5.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Free Book Reader is free to use and share. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
-    <EULA>Free Book Reader is free and comes with no warranty. Use it at your own risk. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
+    <Distribution_Permissions>Free Book Reader is free to use and to share, unchanged and free of charge. It may not be changed or sold. Download sites may list it and offer the unchanged Setup.exe, or link to the download page.</Distribution_Permissions>
+    <EULA>Free Book Reader is free and comes with no warranty. Use it at your own risk. It is free to use and to share, unchanged and free of charge. It may not be changed or sold. The free parts it is built from keep their own licenses, listed in the licenses folder it installs.</EULA>
   </Permissions>
 </XML_DIZ_INFO>
