@@ -120,8 +120,12 @@ free software under the Mozilla Public License 2.0; its source code is at
 [download.documentfoundation.org](https://download.documentfoundation.org/libreoffice/src/26.8.4/). DJThomas only put
 the portable copy together from its program files.
 
+## Facts About Each Program
+
+**[Fact sheets in plain English](pad)**: what each program does, its size, what it needs and what's new.
+
 ## For Download Sites
 
 Each app except the learning games has a PAD file (Portable Application Description 4.0) in the [`pad`](pad) folder,
-with screenshots and icons in [`images`](images). Download sites may list the apps and
+with screenshots and icons in [`images`](images). Those files are code, for a site's computer to read. Download sites may list the apps and
 offer the unchanged Setup.exe files, free of charge.
