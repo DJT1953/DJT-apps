@@ -22,7 +22,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Free Cross Folder Compare-Backup Restore</Program_Name>
-    <Program_Version>1.4.3</Program_Version>
+    <Program_Version>1.4.4</Program_Version>
     <Program_Release_Month>01</Program_Release_Month>
     <Program_Release_Day>01</Program_Release_Day>
     <Program_Release_Year>2027</Program_Release_Year>
@@ -32,13 +32,13 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>WinOther</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Fixed: a damaged photo could make it hang. Newer built-in parts, such as Python 3.14.11. Clearer words: every title, button and note starts with a capital letter. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. "Include subfolders" now starts unticked, and the program says when folders inside were left out. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
+    <Program_Change_Info>Fixed: a folder that Windows would not open was skipped without a word; now the program names it. Fixed: protected PDF files that open without a password can be read again. It now compares the words of .rtf and older .doc documents too. New: a How To Use button opens the guide. Fixed: a damaged photo could make it hang. Newer built-in parts, such as Python 3.14.11. Clearer words: every title, button and note starts with a capital letter. Fixed: turning the mouse wheel no longer changes a box or list the mouse only passes over. "Include subfolders" now starts unticked, and the program says when folders inside were left out. New: Setup can also make a portable copy on a flash drive, which runs on any PC with Windows 10 or 11 and installs nothing there. An About button says the version, who the program is from and where its folder is. Every file it saves is checked before an old one is replaced, and words always fit on their buttons. New look: soft colors, and the name now starts with Free.</Program_Change_Info>
     <Program_Category_Class>System Utilities::File &amp; Disk Management</Program_Category_Class>
-    <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 50 MB on a flash drive</Program_System_Requirements>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit. Portable copy: up to 60 MB on a flash drive</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>17300936</File_Size_Bytes>
-      <File_Size_K>16895</File_Size_K>
-      <File_Size_MB>16.50</File_Size_MB>
+      <File_Size_Bytes>20027233</File_Size_Bytes>
+      <File_Size_K>19558</File_Size_K>
+      <File_Size_MB>19.10</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -50,23 +50,23 @@
       <Char_Desc_45>Finds look-alike copies; restores backups</Char_Desc_45>
       <Char_Desc_80>Finds matching photos and documents in two folders, and restores from a backup.</Char_Desc_80>
       <Char_Desc_250>Compare two folders to find the photos and documents they share, even renamed or resized. Or bring lost files or an older version back from a flash-drive backup, or update it. Look First, tick, copy. Nothing is deleted; Undo puts it back.</Char_Desc_250>
-      <Char_Desc_450>Compare two folders to find the photos and documents they share, even renamed or resized. Or bring lost files or an older version back from a flash-drive backup, or update it. Look First, tick, copy. Nothing is deleted; Undo puts it back. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 50 MB on a flash drive.</Char_Desc_450>
+      <Char_Desc_450>Compare two folders to find the photos and documents they share, even renamed or resized. Or bring lost files or an older version back from a flash-drive backup, or update it. Look First, tick, copy. Nothing is deleted; Undo puts it back. Free. Windows 10 or 11, 64-bit; nothing else to install. Portable copy: up to 60 MB on a flash drive.</Char_Desc_450>
       <Char_Desc_2000>Free Cross Folder Compare - Backup Restore has two tabs. FIND LOOK-ALIKE COPIES lists the photos and documents that two folders have in common, even when the copies have different names, sizes or formats: photos match when they look the same, Word, OpenDocument, RTF, PDF and text files when they share the same words. Click a row to see both files side by side. Pick one rule (keep the newer, older, bigger or smaller copy, or the sharper photo or longer document) and click Move Extras: the other copy of each pair moves into a REMOVED BY DUPLICATE SCAN folder, never deleted, and Undo puts the files back. RESTORE FROM BACKUP brings files back from a flash-drive backup to the PC: files that disappeared, an older version to edit again, or the original of an edited photo. Or it makes or updates the backup from the PC. Choose the backup folder and the PC folder, click Look First (it copies nothing) to see what is missing or changed, tick what you want, then click Copy Now. A file on both sides can come in beside the current one with its date in its name, or replace the older or newer copy. Replaced files are set aside, every copy is checked, nothing is deleted, and Undo takes the copy back.
 
-Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 50 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
+Portable copy: Setup can also put the whole program on a flash drive, and then nothing is installed on the PC. Room needed on the drive: up to 60 MB. On your own PC, choose "Install on this PC" instead: it adds shortcuts and an uninstaller.
 
 Before you install: Windows 10 or 11, 64-bit. The installer is not code-signed (a signing certificate is a paid yearly service), so Windows may show a blue "Windows protected your PC" box: click More info, then Run anyway. A few antivirus programs wrongly flag new unsigned programs; you can check the download against the SHA-256 fingerprint on its release page. No administrator password is needed.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/cross-folder-compare-v1.4.3</Application_Info_URL>
+      <Application_Info_URL>https://github.com/DJT1953/DJT-apps/releases/tag/cross-folder-compare-v1.4.4</Application_Info_URL>
       <Application_Screenshot_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/cross-folder-compare.png</Application_Screenshot_URL>
       <Application_Icon_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/images/cross-folder-compare-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/DJT1953/DJT-apps/main/pad/cross-folder-compare.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/cross-folder-compare-v1.4.3/Free.Cross.Folder.Compare.Setup.1.4.3.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/DJT1953/DJT-apps/releases/download/cross-folder-compare-v1.4.4/Free.Cross.Folder.Compare.Setup.1.4.4.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
   <Permissions>
